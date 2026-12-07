@@ -1,0 +1,2236 @@
+fileFormatVersion: 2
+guid: 5d5dc7962e9480442bcbcf156ab88b19
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2098150070508840738
+    second: pinty idle_0
+  - first:
+      213: 2809432367169934586
+    second: pinty idle_1
+  - first:
+      213: -3436039487198274448
+    second: pinty idle_2
+  - first:
+      213: -7772122562850134531
+    second: pinty idle_3
+  - first:
+      213: -5646084609438570978
+    second: pinty idle_4
+  - first:
+      213: -6250439671305421345
+    second: pinty idle_5
+  - first:
+      213: -4613631996415877831
+    second: pinty idle_6
+  - first:
+      213: -7424541280006283661
+    second: pinty idle_7
+  - first:
+      213: -3249928146409954530
+    second: pinty idle_8
+  - first:
+      213: 4115156638104349867
+    second: pinty idle_9
+  - first:
+      213: 8070995199494117068
+    second: pinty idle_10
+  - first:
+      213: 7626462560126194167
+    second: pinty idle_11
+  - first:
+      213: 7292689602647112263
+    second: pinty idle_12
+  - first:
+      213: -1399043113334748602
+    second: pinty idle_13
+  - first:
+      213: 8054674305641235652
+    second: pinty idle_14
+  - first:
+      213: 2318277032069608039
+    second: pinty idle_15
+  - first:
+      213: 1422405726449924682
+    second: pinty idle_16
+  - first:
+      213: 8486023050480434848
+    second: pinty idle_17
+  - first:
+      213: -7101370884245961124
+    second: pinty idle_18
+  - first:
+      213: 4945165763645226018
+    second: pinty idle_19
+  - first:
+      213: -6328116245127199999
+    second: pinty idle_20
+  - first:
+      213: -7664828475330821304
+    second: pinty idle_21
+  - first:
+      213: -8179956182022024900
+    second: pinty idle_22
+  - first:
+      213: -5308378594736328562
+    second: pinty idle_23
+  - first:
+      213: -5769536015696515719
+    second: pinty idle_24
+  - first:
+      213: -1670203521058287475
+    second: pinty idle_25
+  - first:
+      213: 6987895877512786359
+    second: pinty idle_26
+  - first:
+      213: -4020680967875509881
+    second: pinty idle_27
+  - first:
+      213: 389603706339181616
+    second: pinty idle_28
+  - first:
+      213: -7141267776177862898
+    second: pinty idle_29
+  - first:
+      213: 8177681259015096131
+    second: pinty idle_30
+  - first:
+      213: -6215026914388678410
+    second: pinty idle_31
+  - first:
+      213: 877224019658538359
+    second: pinty idle_32
+  - first:
+      213: -478428491040729252
+    second: pinty idle_33
+  - first:
+      213: -4115844459745157009
+    second: pinty idle_34
+  - first:
+      213: 5233788601994319983
+    second: pinty idle_35
+  - first:
+      213: 2886169693851253954
+    second: pinty idle_36
+  - first:
+      213: -4233918957504141960
+    second: pinty idle_37
+  - first:
+      213: 8929176095812804915
+    second: pinty idle_38
+  - first:
+      213: 2865446496080072035
+    second: pinty idle_39
+  - first:
+      213: 334536005984236527
+    second: pinty idle_40
+  - first:
+      213: -8828893513106661774
+    second: pinty idle_41
+  - first:
+      213: 7482021131021661404
+    second: pinty idle_42
+  - first:
+      213: 6408981858272649948
+    second: pinty idle_43
+  - first:
+      213: 2466785768975872618
+    second: pinty idle_44
+  - first:
+      213: -1922523402104059072
+    second: pinty idle_45
+  - first:
+      213: 8910664548251859919
+    second: pinty idle_46
+  - first:
+      213: 4011325105997056391
+    second: pinty idle_47
+  - first:
+      213: 59328157800592805
+    second: pinty idle_48
+  - first:
+      213: -4523752969763770734
+    second: pinty idle_49
+  - first:
+      213: 1439418626365766712
+    second: pinty idle_50
+  - first:
+      213: 9222496900229016077
+    second: pinty idle_51
+  - first:
+      213: 925715369498924988
+    second: pinty idle_52
+  - first:
+      213: -6113933502648404058
+    second: pinty idle_53
+  - first:
+      213: -8273178987411097084
+    second: pinty idle_54
+  - first:
+      213: -7834070268241506621
+    second: pinty idle_55
+  - first:
+      213: -3897915942776040043
+    second: pinty idle_56
+  - first:
+      213: -1223408841774063614
+    second: pinty idle_57
+  - first:
+      213: 7282322055753259429
+    second: pinty idle_58
+  - first:
+      213: 7616640473304270967
+    second: pinty idle_59
+  - first:
+      213: -6619530014424820419
+    second: pinty idle_60
+  - first:
+      213: -9012537512519588804
+    second: pinty idle_61
+  - first:
+      213: -2376967808325190316
+    second: pinty idle_62
+  - first:
+      213: -4613346535696831560
+    second: pinty idle_63
+  - first:
+      213: -5241407353301093772
+    second: pinty idle_64
+  - first:
+      213: 7608568474479117062
+    second: pinty idle_65
+  - first:
+      213: 9188402556086251245
+    second: pinty idle_66
+  - first:
+      213: -7148666021766577008
+    second: pinty idle_67
+  - first:
+      213: -1062618554726963887
+    second: pinty idle_68
+  - first:
+      213: -5980399335612924324
+    second: pinty idle_69
+  - first:
+      213: 3279761274795922756
+    second: pinty idle_70
+  - first:
+      213: -3236438721683728615
+    second: pinty idle_71
+  - first:
+      213: 5199478101471091155
+    second: pinty idle_72
+  - first:
+      213: 3973620990535955904
+    second: pinty idle_73
+  - first:
+      213: 6297262322690015991
+    second: pinty idle_74
+  - first:
+      213: 2061899451948503429
+    second: pinty idle_75
+  - first:
+      213: -3211554396264632529
+    second: pinty idle_76
+  - first:
+      213: 4568918295214754116
+    second: pinty idle_77
+  - first:
+      213: -8212828433756148234
+    second: pinty idle_78
+  - first:
+      213: 2892064016575592911
+    second: pinty idle_79
+  - first:
+      213: -809901229981670705
+    second: pinty idle_80
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: pinty idle_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1239
+        height: 952
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed81cd990afd1e2e0800000000000000
+      internalID: -2098150070508840738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty idle_1
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 1014
+        width: 299
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af416a95adb1df620800000000000000
+      internalID: 2809432367169934586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty idle_2
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 1068
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07cd4539a4cb050d0800000000000000
+      internalID: -3436039487198274448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty idle_3
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 929
+        width: 20
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df5e48225bfd32490800000000000000
+      internalID: -7772122562850134531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty idle_4
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 951
+        width: 357
+        height: 271
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e162d9246f315a1b0800000000000000
+      internalID: -5646084609438570978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty idle_5
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 1018
+        width: 43
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fddb4d53c3af149a0800000000000000
+      internalID: -6250439671305421345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty idle_6
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 1002
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93d5141b42619ffb0800000000000000
+      internalID: -4613631996415877831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty idle_7
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 947
+        width: 89
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37e5001fa0bb6f890800000000000000
+      internalID: -7424541280006283661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty idle_8
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 1002
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e13e0b7d19fe5e2d0800000000000000
+      internalID: -3249928146409954530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty idle_9
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 1132
+        width: 110
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bacec49c829fb1930800000000000000
+      internalID: 4115156638104349867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty idle_10
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 942
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc6dab93f5fe10070800000000000000
+      internalID: 8070995199494117068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty idle_11
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 953
+        width: 22
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f1532daa43a6d960800000000000000
+      internalID: 7626462560126194167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty idle_12
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 953
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74a37f62e86d43560800000000000000
+      internalID: 7292689602647112263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty idle_13
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 962
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64ac93c63b9959ce0800000000000000
+      internalID: -1399043113334748602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty idle_14
+      rect:
+        serializedVersion: 2
+        x: 953
+        y: 964
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c446310b93f7cf60800000000000000
+      internalID: 8054674305641235652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty idle_15
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 955
+        width: 19
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 762b47b8dac2c2020800000000000000
+      internalID: 2318277032069608039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty idle_16
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 964
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4a7783d8766db310800000000000000
+      internalID: 1422405726449924682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty idle_17
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 966
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0aeb9a7e00964c570800000000000000
+      internalID: 8486023050480434848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty idle_18
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 964
+        width: 214
+        height: 252
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c56c7323eccd27d90800000000000000
+      internalID: -7101370884245961124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty idle_19
+      rect:
+        serializedVersion: 2
+        x: 1069
+        y: 939
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22c3f79bf02c0a440800000000000000
+      internalID: 4945165763645226018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty idle_20
+      rect:
+        serializedVersion: 2
+        x: 1075
+        y: 1018
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10380d78dc30e28a0800000000000000
+      internalID: -6328116245127199999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty idle_21
+      rect:
+        serializedVersion: 2
+        x: 1075
+        y: 986
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8438b979c1f01a590800000000000000
+      internalID: -7664828475330821304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty idle_22
+      rect:
+        serializedVersion: 2
+        x: 1089
+        y: 1018
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3111541135fa7e80800000000000000
+      internalID: -8179956182022024900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty idle_23
+      rect:
+        serializedVersion: 2
+        x: 1091
+        y: 971
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8034770bc9d456b0800000000000000
+      internalID: -5308378594736328562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty idle_24
+      rect:
+        serializedVersion: 2
+        x: 1156
+        y: 1010
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97d2691ef8d7eefa0800000000000000
+      internalID: -5769536015696515719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty idle_25
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 1026
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d80d6b82fbe32d8e0800000000000000
+      internalID: -1670203521058287475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty idle_26
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 1018
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b1f092f64ef9f060800000000000000
+      internalID: 6987895877512786359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty idle_27
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 939
+        width: 21
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7814b9256fba338c0800000000000000
+      internalID: -4020680967875509881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty idle_28
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 940
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 034c587b186286500800000000000000
+      internalID: 389603706339181616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty idle_29
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 935
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0789fa2bce15ec90800000000000000
+      internalID: -7141267776177862898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty idle_30
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 923
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 347c6f127c5fc7170800000000000000
+      internalID: 8177681259015096131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty idle_31
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 928
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f8ee5233f9cfb9a0800000000000000
+      internalID: -6215026914388678410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty idle_32
+      rect:
+        serializedVersion: 2
+        x: 1117
+        y: 931
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77dff2029968c2c00800000000000000
+      internalID: 877224019658538359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty idle_33
+      rect:
+        serializedVersion: 2
+        x: 1156
+        y: 923
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c57571d72d74c59f0800000000000000
+      internalID: -478428491040729252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty idle_34
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 466
+        width: 31
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f606122454591e6c0800000000000000
+      internalID: -4115844459745157009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty idle_35
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 370
+        width: 5
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f681c53f00722a840800000000000000
+      internalID: 5233788601994319983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty idle_36
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 258
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cc70838b0cbd0820800000000000000
+      internalID: 2886169693851253954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty idle_37
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 240
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8756c22f3291e35c0800000000000000
+      internalID: -4233918957504141960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty idle_38
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 230
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 331e4dfa95ecaeb70800000000000000
+      internalID: 8929176095812804915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty idle_39
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 216
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36d8db9086c14c720800000000000000
+      internalID: 2865446496080072035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty idle_40
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 228
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe3b44999b284a400800000000000000
+      internalID: 334536005984236527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty idle_41
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 240
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27ed6879028797580800000000000000
+      internalID: -8828893513106661774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty idle_42
+      rect:
+        serializedVersion: 2
+        x: 1055
+        y: 196
+        width: 41
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd43384c39a75d760800000000000000
+      internalID: 7482021131021661404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty idle_43
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 204
+        width: 32
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd2a34a3b0741f850800000000000000
+      internalID: 6408981858272649948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty idle_44
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 224
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a62bbc85698cb3220800000000000000
+      internalID: 2466785768975872618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty idle_45
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 206
+        width: 43
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04b4639d623d155e0800000000000000
+      internalID: -1922523402104059072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty idle_46
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 215
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcbf737223a09ab70800000000000000
+      internalID: 8910664548251859919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty idle_47
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 214
+        width: 11
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7898f855ee61ba730800000000000000
+      internalID: 4011325105997056391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty idle_48
+      rect:
+        serializedVersion: 2
+        x: 1053
+        y: 206
+        width: 7
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a5f1ea25a6c2d000800000000000000
+      internalID: 59328157800592805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty idle_49
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 190
+        width: 39
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29eac9154a66831c0800000000000000
+      internalID: -4523752969763770734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty idle_50
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 168
+        width: 69
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83cbc934d97d9f310800000000000000
+      internalID: 1439418626365766712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty idle_51
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 160
+        width: 71
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0aaa406114ecff70800000000000000
+      internalID: 9222496900229016077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty idle_52
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 213
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb75a12593dc8dc00800000000000000
+      internalID: 925715369498924988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty idle_53
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 190
+        width: 38
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a738425fd1f62ba0800000000000000
+      internalID: -6113933502648404058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty idle_54
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 194
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40ab22c4b83cf2d80800000000000000
+      internalID: -8273178987411097084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty idle_55
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 200
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ce0404099ac74390800000000000000
+      internalID: -7834070268241506621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty idle_56
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 192
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59590822a12d7e9c0800000000000000
+      internalID: -3897915942776040043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty idle_57
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 191
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2002cfae324950fe0800000000000000
+      internalID: -1223408841774063614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty idle_58
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 192
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a95a298351001560800000000000000
+      internalID: 7282322055753259429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty idle_59
+      rect:
+        serializedVersion: 2
+        x: 1069
+        y: 204
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7780a21e72eb3b960800000000000000
+      internalID: 7616640473304270967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty idle_60
+      rect:
+        serializedVersion: 2
+        x: 1075
+        y: 198
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d351c2e0684b224a0800000000000000
+      internalID: -6619530014424820419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty idle_61
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 192
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c34236102e80de280800000000000000
+      internalID: -9012537512519588804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty idle_62
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 150
+        width: 41
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45dfc3e3f50530fd0800000000000000
+      internalID: -2376967808325190316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty idle_63
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 180
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bbe202b4c91affb0800000000000000
+      internalID: -4613346535696831560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty idle_64
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 186
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4723e5748c7c247b0800000000000000
+      internalID: -5241407353301093772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty idle_65
+      rect:
+        serializedVersion: 2
+        x: 1069
+        y: 176
+        width: 21
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 603409237b0179960800000000000000
+      internalID: 7608568474479117062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty idle_66
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 182
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: deeefc84173c38f70800000000000000
+      internalID: 9188402556086251245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty idle_67
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 178
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 094c2b2e026dacc90800000000000000
+      internalID: -7148666021766577008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty idle_68
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 158
+        width: 17
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 155a2c1fd02d041f0800000000000000
+      internalID: -1062618554726963887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty idle_69
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 178
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5e3fc16d7a510da0800000000000000
+      internalID: -5980399335612924324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty idle_70
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 160
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4451b44a08d048d20800000000000000
+      internalID: 3279761274795922756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty idle_71
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 160
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 917d8b8412cd513d0800000000000000
+      internalID: -3236438721683728615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty idle_72
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 130
+        width: 27
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d95b9709c1482840800000000000000
+      internalID: 5199478101471091155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty idle_73
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 158
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c57eecdc33252730800000000000000
+      internalID: 3973620990535955904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty idle_74
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 158
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f2c369d7be546750800000000000000
+      internalID: 6297262322690015991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty idle_75
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 162
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58196fb80a65d9c10800000000000000
+      internalID: 2061899451948503429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty idle_76
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 128
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2f6dc9ca444e63d0800000000000000
+      internalID: -3211554396264632529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty idle_77
+      rect:
+        serializedVersion: 2
+        x: 717
+        y: 136
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4490f0a7bfe086f30800000000000000
+      internalID: 4568918295214754116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty idle_78
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 128
+        width: 19
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fdacbc8d0c260e80800000000000000
+      internalID: -8212828433756148234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty idle_79
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 128
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc97da776eca22820800000000000000
+      internalID: 2892064016575592911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty idle_80
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 55
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc26ac35f17a2c4f0800000000000000
+      internalID: -809901229981670705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      pinty idle_0: -2098150070508840738
+      pinty idle_1: 2809432367169934586
+      pinty idle_10: 8070995199494117068
+      pinty idle_11: 7626462560126194167
+      pinty idle_12: 7292689602647112263
+      pinty idle_13: -1399043113334748602
+      pinty idle_14: 8054674305641235652
+      pinty idle_15: 2318277032069608039
+      pinty idle_16: 1422405726449924682
+      pinty idle_17: 8486023050480434848
+      pinty idle_18: -7101370884245961124
+      pinty idle_19: 4945165763645226018
+      pinty idle_2: -3436039487198274448
+      pinty idle_20: -6328116245127199999
+      pinty idle_21: -7664828475330821304
+      pinty idle_22: -8179956182022024900
+      pinty idle_23: -5308378594736328562
+      pinty idle_24: -5769536015696515719
+      pinty idle_25: -1670203521058287475
+      pinty idle_26: 6987895877512786359
+      pinty idle_27: -4020680967875509881
+      pinty idle_28: 389603706339181616
+      pinty idle_29: -7141267776177862898
+      pinty idle_3: -7772122562850134531
+      pinty idle_30: 8177681259015096131
+      pinty idle_31: -6215026914388678410
+      pinty idle_32: 877224019658538359
+      pinty idle_33: -478428491040729252
+      pinty idle_34: -4115844459745157009
+      pinty idle_35: 5233788601994319983
+      pinty idle_36: 2886169693851253954
+      pinty idle_37: -4233918957504141960
+      pinty idle_38: 8929176095812804915
+      pinty idle_39: 2865446496080072035
+      pinty idle_4: -5646084609438570978
+      pinty idle_40: 334536005984236527
+      pinty idle_41: -8828893513106661774
+      pinty idle_42: 7482021131021661404
+      pinty idle_43: 6408981858272649948
+      pinty idle_44: 2466785768975872618
+      pinty idle_45: -1922523402104059072
+      pinty idle_46: 8910664548251859919
+      pinty idle_47: 4011325105997056391
+      pinty idle_48: 59328157800592805
+      pinty idle_49: -4523752969763770734
+      pinty idle_5: -6250439671305421345
+      pinty idle_50: 1439418626365766712
+      pinty idle_51: 9222496900229016077
+      pinty idle_52: 925715369498924988
+      pinty idle_53: -6113933502648404058
+      pinty idle_54: -8273178987411097084
+      pinty idle_55: -7834070268241506621
+      pinty idle_56: -3897915942776040043
+      pinty idle_57: -1223408841774063614
+      pinty idle_58: 7282322055753259429
+      pinty idle_59: 7616640473304270967
+      pinty idle_6: -4613631996415877831
+      pinty idle_60: -6619530014424820419
+      pinty idle_61: -9012537512519588804
+      pinty idle_62: -2376967808325190316
+      pinty idle_63: -4613346535696831560
+      pinty idle_64: -5241407353301093772
+      pinty idle_65: 7608568474479117062
+      pinty idle_66: 9188402556086251245
+      pinty idle_67: -7148666021766577008
+      pinty idle_68: -1062618554726963887
+      pinty idle_69: -5980399335612924324
+      pinty idle_7: -7424541280006283661
+      pinty idle_70: 3279761274795922756
+      pinty idle_71: -3236438721683728615
+      pinty idle_72: 5199478101471091155
+      pinty idle_73: 3973620990535955904
+      pinty idle_74: 6297262322690015991
+      pinty idle_75: 2061899451948503429
+      pinty idle_76: -3211554396264632529
+      pinty idle_77: 4568918295214754116
+      pinty idle_78: -8212828433756148234
+      pinty idle_79: 2892064016575592911
+      pinty idle_8: -3249928146409954530
+      pinty idle_80: -809901229981670705
+      pinty idle_9: 4115156638104349867
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

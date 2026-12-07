@@ -1,0 +1,2236 @@
+fileFormatVersion: 2
+guid: 3e2b04deabe26c449accec02b7d68ef6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6283048457482322656
+    second: pinty normal_0
+  - first:
+      213: -189258481643888043
+    second: pinty normal_1
+  - first:
+      213: 1538869952223625477
+    second: pinty normal_2
+  - first:
+      213: -3475784100361207966
+    second: pinty normal_3
+  - first:
+      213: 3916161399413668368
+    second: pinty normal_4
+  - first:
+      213: 918768344498392829
+    second: pinty normal_5
+  - first:
+      213: -3951780325410088804
+    second: pinty normal_6
+  - first:
+      213: -931410739094174598
+    second: pinty normal_7
+  - first:
+      213: 2285195084544183577
+    second: pinty normal_8
+  - first:
+      213: 3013132601771628197
+    second: pinty normal_9
+  - first:
+      213: 6188279588099345471
+    second: pinty normal_10
+  - first:
+      213: 1775551201880490402
+    second: pinty normal_11
+  - first:
+      213: 8912155574301505807
+    second: pinty normal_12
+  - first:
+      213: 4753887832426717437
+    second: pinty normal_13
+  - first:
+      213: 2280194662530710240
+    second: pinty normal_14
+  - first:
+      213: 4964582341347180597
+    second: pinty normal_15
+  - first:
+      213: -8260545291151511098
+    second: pinty normal_16
+  - first:
+      213: 3466248260921055172
+    second: pinty normal_17
+  - first:
+      213: 4035695482278909226
+    second: pinty normal_18
+  - first:
+      213: -3894521107068685837
+    second: pinty normal_19
+  - first:
+      213: -7811794066474013853
+    second: pinty normal_20
+  - first:
+      213: -9025915285885368105
+    second: pinty normal_21
+  - first:
+      213: -6053162942886355054
+    second: pinty normal_22
+  - first:
+      213: 5564092434318417672
+    second: pinty normal_23
+  - first:
+      213: 1163879866457380438
+    second: pinty normal_24
+  - first:
+      213: 8594053735983285827
+    second: pinty normal_25
+  - first:
+      213: -8534507357351416367
+    second: pinty normal_26
+  - first:
+      213: 6405572951906301753
+    second: pinty normal_27
+  - first:
+      213: 6507636087381749161
+    second: pinty normal_28
+  - first:
+      213: 5300173100417634279
+    second: pinty normal_29
+  - first:
+      213: -6257433543321062551
+    second: pinty normal_30
+  - first:
+      213: 5177217865893911026
+    second: pinty normal_31
+  - first:
+      213: 3667481268786800593
+    second: pinty normal_32
+  - first:
+      213: 240066452216828019
+    second: pinty normal_33
+  - first:
+      213: -5441158007010416830
+    second: pinty normal_34
+  - first:
+      213: -4397662350711442454
+    second: pinty normal_35
+  - first:
+      213: 2420409702923386217
+    second: pinty normal_36
+  - first:
+      213: -7169665144353969343
+    second: pinty normal_37
+  - first:
+      213: 2600143318059832147
+    second: pinty normal_38
+  - first:
+      213: 1628355669286462951
+    second: pinty normal_39
+  - first:
+      213: 8697968605131913790
+    second: pinty normal_40
+  - first:
+      213: -3684701383358205061
+    second: pinty normal_41
+  - first:
+      213: 2740358693906724624
+    second: pinty normal_42
+  - first:
+      213: 8850786359080111886
+    second: pinty normal_43
+  - first:
+      213: -3613986681102045094
+    second: pinty normal_44
+  - first:
+      213: 6994975093038562478
+    second: pinty normal_45
+  - first:
+      213: -3072392699336994938
+    second: pinty normal_46
+  - first:
+      213: 8226709459157363951
+    second: pinty normal_47
+  - first:
+      213: 1473095622303436850
+    second: pinty normal_48
+  - first:
+      213: 4954453682484324292
+    second: pinty normal_49
+  - first:
+      213: -6508537292940856275
+    second: pinty normal_50
+  - first:
+      213: -7770858633397565813
+    second: pinty normal_51
+  - first:
+      213: -5650003764279798467
+    second: pinty normal_52
+  - first:
+      213: -8050101033820901952
+    second: pinty normal_53
+  - first:
+      213: 4332748894502361131
+    second: pinty normal_54
+  - first:
+      213: 5129882987639827079
+    second: pinty normal_55
+  - first:
+      213: -3732152603662635362
+    second: pinty normal_56
+  - first:
+      213: 8154356688117816537
+    second: pinty normal_57
+  - first:
+      213: 8333603172940916694
+    second: pinty normal_58
+  - first:
+      213: 7171023953166762689
+    second: pinty normal_59
+  - first:
+      213: -203554896837986590
+    second: pinty normal_60
+  - first:
+      213: 2346698880006838149
+    second: pinty normal_61
+  - first:
+      213: -2924635265462565671
+    second: pinty normal_62
+  - first:
+      213: 8064173728728325116
+    second: pinty normal_63
+  - first:
+      213: -883794246411892101
+    second: pinty normal_64
+  - first:
+      213: 2845671861048806448
+    second: pinty normal_65
+  - first:
+      213: 7469385011466722369
+    second: pinty normal_66
+  - first:
+      213: 6115804984232943752
+    second: pinty normal_67
+  - first:
+      213: -43218127654464404
+    second: pinty normal_68
+  - first:
+      213: 2170389832473723725
+    second: pinty normal_69
+  - first:
+      213: -1776115644859895186
+    second: pinty normal_70
+  - first:
+      213: 1960662759472730235
+    second: pinty normal_71
+  - first:
+      213: 4143859990195554892
+    second: pinty normal_72
+  - first:
+      213: -7105002046182216287
+    second: pinty normal_73
+  - first:
+      213: 583674536800155707
+    second: pinty normal_74
+  - first:
+      213: -4714819968463698614
+    second: pinty normal_75
+  - first:
+      213: 4367897743983671199
+    second: pinty normal_76
+  - first:
+      213: 6733032392645056326
+    second: pinty normal_77
+  - first:
+      213: 9112367580025090184
+    second: pinty normal_78
+  - first:
+      213: 8033868537715578556
+    second: pinty normal_79
+  - first:
+      213: 129635626254465693
+    second: pinty normal_80
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: pinty normal_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1239
+        height: 952
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02d333987b02ec8a0800000000000000
+      internalID: -6283048457482322656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty normal_1
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 1014
+        width: 299
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 552e2e6e96e9f5df0800000000000000
+      internalID: -189258481643888043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty normal_2
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 1068
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 501cfc9711a2b5510800000000000000
+      internalID: 1538869952223625477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty normal_3
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 929
+        width: 20
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26ff406b6c883cfc0800000000000000
+      internalID: -3475784100361207966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty normal_4
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 951
+        width: 357
+        height: 271
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01af5274b00095630800000000000000
+      internalID: 3916161399413668368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty normal_5
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 1018
+        width: 43
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfe43b401fe10cc00800000000000000
+      internalID: 918768344498392829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty normal_6
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 1002
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c98dd814bb47829c0800000000000000
+      internalID: -3951780325410088804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty normal_7
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 947
+        width: 89
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a74ce4c1ed6f213f0800000000000000
+      internalID: -931410739094174598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty normal_8
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 1002
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91d89b862d4a6bf10800000000000000
+      internalID: 2285195084544183577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty normal_9
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 1132
+        width: 110
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a61fb5132cc0d920800000000000000
+      internalID: 3013132601771628197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty normal_10
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 942
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3c467b9f7f21e550800000000000000
+      internalID: 6188279588099345471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty normal_11
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 953
+        width: 22
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a1ca9c296604a810800000000000000
+      internalID: 1775551201880490402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty normal_12
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 953
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f093245b6465eab70800000000000000
+      internalID: 8912155574301505807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty normal_13
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 962
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df0a8d1ebc339f140800000000000000
+      internalID: 4753887832426717437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty normal_14
+      rect:
+        serializedVersion: 2
+        x: 953
+        y: 964
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ea72eee6f0e4af10800000000000000
+      internalID: 2280194662530710240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty normal_15
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 955
+        width: 19
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5300d22065db5e440800000000000000
+      internalID: 4964582341347180597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty normal_16
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 964
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c173ede2d5ac5d80800000000000000
+      internalID: -8260545291151511098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty normal_17
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 966
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c7d387ad669a1030800000000000000
+      internalID: 3466248260921055172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty normal_18
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 964
+        width: 214
+        height: 252
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2512eab8aba10830800000000000000
+      internalID: 4035695482278909226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty normal_19
+      rect:
+        serializedVersion: 2
+        x: 1069
+        y: 939
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f1f8eaefa1e3f9c0800000000000000
+      internalID: -3894521107068685837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty normal_20
+      rect:
+        serializedVersion: 2
+        x: 1075
+        y: 1018
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36bef496faee69390800000000000000
+      internalID: -7811794066474013853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty normal_21
+      rect:
+        serializedVersion: 2
+        x: 1075
+        y: 986
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d8c80c6ed18db280800000000000000
+      internalID: -9025915285885368105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty normal_22
+      rect:
+        serializedVersion: 2
+        x: 1089
+        y: 1018
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29f53bddf58defba0800000000000000
+      internalID: -6053162942886355054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty normal_23
+      rect:
+        serializedVersion: 2
+        x: 1091
+        y: 971
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80fdcf4d690a73d40800000000000000
+      internalID: 5564092434318417672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty normal_24
+      rect:
+        serializedVersion: 2
+        x: 1156
+        y: 1010
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 656db61729ee62010800000000000000
+      internalID: 1163879866457380438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty normal_25
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 1026
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34607e1f656344770800000000000000
+      internalID: 8594053735983285827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty normal_26
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 1018
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dd6c18b6c65f8980800000000000000
+      internalID: -8534507357351416367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty normal_27
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 939
+        width: 21
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 937b93d59aa25e850800000000000000
+      internalID: 6405572951906301753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty normal_28
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 940
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ade6e3ea84cf4a50800000000000000
+      internalID: 6507636087381749161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty normal_29
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 935
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ef49727a5ffd8940800000000000000
+      internalID: 5300173100417634279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty normal_30
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 923
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 963fbbc78512929a0800000000000000
+      internalID: -6257433543321062551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty normal_31
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 928
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f9996d083c29d740800000000000000
+      internalID: 5177217865893911026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty normal_32
+      rect:
+        serializedVersion: 2
+        x: 1117
+        y: 931
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d7af6668c285e230800000000000000
+      internalID: 3667481268786800593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty normal_33
+      rect:
+        serializedVersion: 2
+        x: 1156
+        y: 923
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3705fd69a23e45300800000000000000
+      internalID: 240066452216828019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty normal_34
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 466
+        width: 31
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2472f510f9f1d74b0800000000000000
+      internalID: -5441158007010416830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty normal_35
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 370
+        width: 5
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae33cbf446d58f2c0800000000000000
+      internalID: -4397662350711442454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty normal_36
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 258
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96d38a90dc5079120800000000000000
+      internalID: 2420409702923386217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty normal_37
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 240
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14b2848a98b308c90800000000000000
+      internalID: -7169665144353969343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty normal_38
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 230
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 353df065290951420800000000000000
+      internalID: 2600143318059832147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty normal_39
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 216
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e520d39ad4199610800000000000000
+      internalID: 1628355669286462951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty normal_40
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 228
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3a3360dc5465b870800000000000000
+      internalID: 8697968605131913790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty normal_41
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 240
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b733b8d3d9f4ddcc0800000000000000
+      internalID: -3684701383358205061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty normal_42
+      rect:
+        serializedVersion: 2
+        x: 1055
+        y: 196
+        width: 41
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 017b67b86b5b70620800000000000000
+      internalID: 2740358693906724624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty normal_43
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 204
+        width: 32
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0fc7d3dc4f44da70800000000000000
+      internalID: 8850786359080111886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty normal_44
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 224
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a507be1e24a88ddc0800000000000000
+      internalID: -3613986681102045094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty normal_45
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 206
+        width: 43
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eacb44149c4231160800000000000000
+      internalID: 6994975093038562478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty normal_46
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 215
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68fc3814e1bac55d0800000000000000
+      internalID: -3072392699336994938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty normal_47
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 214
+        width: 11
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fecab678aa42b2270800000000000000
+      internalID: 8226709459157363951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty normal_48
+      rect:
+        serializedVersion: 2
+        x: 1053
+        y: 206
+        width: 7
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2305497e9ac717410800000000000000
+      internalID: 1473095622303436850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty normal_49
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 190
+        width: 39
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c7aa98df51c1c440800000000000000
+      internalID: 4954453682484324292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty normal_50
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 168
+        width: 69
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d24b0e6d0d70da5a0800000000000000
+      internalID: -6508537292940856275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty normal_51
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 160
+        width: 71
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b868f84ae3d582490800000000000000
+      internalID: -7770858633397565813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty normal_52
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 213
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d359b7ae2872791b0800000000000000
+      internalID: -5650003764279798467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty normal_53
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 190
+        width: 38
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cda911d2cb484090800000000000000
+      internalID: -8050101033820901952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty normal_54
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 194
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2897c5e924012c30800000000000000
+      internalID: 4332748894502361131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty normal_55
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 200
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78a6791e561013740800000000000000
+      internalID: 5129882987639827079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty normal_56
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 192
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9ea3231bfab43cc0800000000000000
+      internalID: -3732152603662635362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty normal_57
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 191
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dcd71744381a2170800000000000000
+      internalID: 8154356688117816537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty normal_58
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 192
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d72636bee7e6a370800000000000000
+      internalID: 8333603172940916694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty normal_59
+      rect:
+        serializedVersion: 2
+        x: 1069
+        y: 204
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c2825caa48948360800000000000000
+      internalID: 7171023953166762689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty normal_60
+      rect:
+        serializedVersion: 2
+        x: 1075
+        y: 198
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e63ea956e3dc2df0800000000000000
+      internalID: -203554896837986590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty normal_61
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 192
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5875d91b236219020800000000000000
+      internalID: 2346698880006838149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty normal_62
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 150
+        width: 41
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d40680b8bb9967d0800000000000000
+      internalID: -2924635265462565671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty normal_63
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 180
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfb93ebc743b9ef60800000000000000
+      internalID: 8064173728728325116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty normal_64
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 186
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7ac510c0d12cb3f0800000000000000
+      internalID: -883794246411892101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty normal_65
+      rect:
+        serializedVersion: 2
+        x: 1069
+        y: 176
+        width: 21
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03c83290b7bdd7720800000000000000
+      internalID: 2845671861048806448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty normal_66
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 182
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14cd91be71698a760800000000000000
+      internalID: 7469385011466722369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty normal_67
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 178
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 880a4c0fa34bfd450800000000000000
+      internalID: 6115804984232943752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty normal_68
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 158
+        width: 17
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c645c458755766ff0800000000000000
+      internalID: -43218127654464404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty normal_69
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 178
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4347bcad06ce1e10800000000000000
+      internalID: 2170389832473723725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty normal_70
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 160
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e62bc143b38f957e0800000000000000
+      internalID: -1776115644859895186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty normal_71
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 160
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7095b6446ca53b10800000000000000
+      internalID: 1960662759472730235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty normal_72
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 130
+        width: 27
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4a4f8ab4b2f18930800000000000000
+      internalID: 4143859990195554892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty normal_73
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 158
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ada2ec6846f56d90800000000000000
+      internalID: -7105002046182216287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty normal_74
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 158
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b38f96616e0a91800800000000000000
+      internalID: 583674536800155707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty normal_75
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 162
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a458dc70838919eb0800000000000000
+      internalID: -4714819968463698614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty normal_76
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 128
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9770652bd3ed9c30800000000000000
+      internalID: 4367897743983671199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty normal_77
+      rect:
+        serializedVersion: 2
+        x: 717
+        y: 136
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6479ec8b949807d50800000000000000
+      internalID: 6733032392645056326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty normal_78
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 128
+        width: 19
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8807e2ed802a57e70800000000000000
+      internalID: 9112367580025090184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty normal_79
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 128
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb659baaed80e7f60800000000000000
+      internalID: 8033868537715578556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinty normal_80
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 55
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9af12d4aee8cc100800000000000000
+      internalID: 129635626254465693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      pinty normal_0: -6283048457482322656
+      pinty normal_1: -189258481643888043
+      pinty normal_10: 6188279588099345471
+      pinty normal_11: 1775551201880490402
+      pinty normal_12: 8912155574301505807
+      pinty normal_13: 4753887832426717437
+      pinty normal_14: 2280194662530710240
+      pinty normal_15: 4964582341347180597
+      pinty normal_16: -8260545291151511098
+      pinty normal_17: 3466248260921055172
+      pinty normal_18: 4035695482278909226
+      pinty normal_19: -3894521107068685837
+      pinty normal_2: 1538869952223625477
+      pinty normal_20: -7811794066474013853
+      pinty normal_21: -9025915285885368105
+      pinty normal_22: -6053162942886355054
+      pinty normal_23: 5564092434318417672
+      pinty normal_24: 1163879866457380438
+      pinty normal_25: 8594053735983285827
+      pinty normal_26: -8534507357351416367
+      pinty normal_27: 6405572951906301753
+      pinty normal_28: 6507636087381749161
+      pinty normal_29: 5300173100417634279
+      pinty normal_3: -3475784100361207966
+      pinty normal_30: -6257433543321062551
+      pinty normal_31: 5177217865893911026
+      pinty normal_32: 3667481268786800593
+      pinty normal_33: 240066452216828019
+      pinty normal_34: -5441158007010416830
+      pinty normal_35: -4397662350711442454
+      pinty normal_36: 2420409702923386217
+      pinty normal_37: -7169665144353969343
+      pinty normal_38: 2600143318059832147
+      pinty normal_39: 1628355669286462951
+      pinty normal_4: 3916161399413668368
+      pinty normal_40: 8697968605131913790
+      pinty normal_41: -3684701383358205061
+      pinty normal_42: 2740358693906724624
+      pinty normal_43: 8850786359080111886
+      pinty normal_44: -3613986681102045094
+      pinty normal_45: 6994975093038562478
+      pinty normal_46: -3072392699336994938
+      pinty normal_47: 8226709459157363951
+      pinty normal_48: 1473095622303436850
+      pinty normal_49: 4954453682484324292
+      pinty normal_5: 918768344498392829
+      pinty normal_50: -6508537292940856275
+      pinty normal_51: -7770858633397565813
+      pinty normal_52: -5650003764279798467
+      pinty normal_53: -8050101033820901952
+      pinty normal_54: 4332748894502361131
+      pinty normal_55: 5129882987639827079
+      pinty normal_56: -3732152603662635362
+      pinty normal_57: 8154356688117816537
+      pinty normal_58: 8333603172940916694
+      pinty normal_59: 7171023953166762689
+      pinty normal_6: -3951780325410088804
+      pinty normal_60: -203554896837986590
+      pinty normal_61: 2346698880006838149
+      pinty normal_62: -2924635265462565671
+      pinty normal_63: 8064173728728325116
+      pinty normal_64: -883794246411892101
+      pinty normal_65: 2845671861048806448
+      pinty normal_66: 7469385011466722369
+      pinty normal_67: 6115804984232943752
+      pinty normal_68: -43218127654464404
+      pinty normal_69: 2170389832473723725
+      pinty normal_7: -931410739094174598
+      pinty normal_70: -1776115644859895186
+      pinty normal_71: 1960662759472730235
+      pinty normal_72: 4143859990195554892
+      pinty normal_73: -7105002046182216287
+      pinty normal_74: 583674536800155707
+      pinty normal_75: -4714819968463698614
+      pinty normal_76: 4367897743983671199
+      pinty normal_77: 6733032392645056326
+      pinty normal_78: 9112367580025090184
+      pinty normal_79: 8033868537715578556
+      pinty normal_8: 2285195084544183577
+      pinty normal_80: 129635626254465693
+      pinty normal_9: 3013132601771628197
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1 @@
+PASS: photo raycast and crop pointer mapping.

@@ -1,0 +1,1 @@
+PASS: lighting, detail, small crop, crop dimensions and orientation, full photo ownership, boundary clamp.

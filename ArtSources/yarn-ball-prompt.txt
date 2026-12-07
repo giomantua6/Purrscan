@@ -1,0 +1,6 @@
+Generation method: built-in image_gen tool
+Transparent background: true
+Project asset: Assets/Resources/Navigation/play yarn.png
+
+Final prompt:
+Use case: stylized-concept. Asset type: standalone transparent PNG game UI icon for the Play action in Purrscan, a cute cat companion app. Primary request: one charming orange yarn ball with a short loose curling yarn tail. Style: polished hand-drawn kawaii sticker illustration matching colorful cat-care icons; bold smooth dark chocolate-brown outlines, warm saturated orange and amber yarn strands, cream highlights, clean cel shading and gentle dimensionality. Composition: square, centered, isolated yarn ball and tail fill about 85% of the canvas, generous safe margins, readable at small mobile button size. Yarn windings should be clear and simplified rather than fine noisy threads. Actual transparent background. No cat, no hands, no text, no letters, no watermark, no button rectangle, no surrounding scene, no checkerboard backdrop.

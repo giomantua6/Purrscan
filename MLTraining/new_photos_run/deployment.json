@@ -1,0 +1,10 @@
+{
+  "previous_model_sha256": "19e24290ef2c5069a7eb6ee82b9c8ea9d0f010c48e27028bb02750e29a749a44",
+  "updated_model_sha256": "1071ca55fcd568b7bd9b9699ff40149983ed9106906597bbf603857f2350f334",
+  "detector_sha256": "13bf34627e3a68a7972c66982a149664d2e48136995e5d78165c64504c9dbf5c",
+  "version": "purrscan-breed-2026-11-15-newphotos",
+  "class_order_unchanged": true,
+  "onnx_checked": true,
+  "unity_device_tested": false,
+  "apk_rebuilt": false
+}

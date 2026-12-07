@@ -1,0 +1,153 @@
+{
+    "passed": true,
+    "portraitBuildConfigured": true,
+    "profilesChecked": 21,
+    "checkedUtc": "2026-11-13T10:41:49.9425449Z",
+    "error": "",
+    "textOverflow": [],
+    "cases": [
+        {
+            "name": "Small 3:2",
+            "width": 320,
+            "height": 480,
+            "safeFrameInside": true,
+            "buttonsInside": true,
+            "twoColumns": true,
+            "squareCards": true,
+            "allCardsPresent": true,
+            "scale": 0.375
+        },
+        {
+            "name": "Compact 16:9",
+            "width": 360,
+            "height": 640,
+            "safeFrameInside": true,
+            "buttonsInside": true,
+            "twoColumns": true,
+            "squareCards": true,
+            "allCardsPresent": true,
+            "scale": 0.5
+        },
+        {
+            "name": "WVGA",
+            "width": 480,
+            "height": 800,
+            "safeFrameInside": true,
+            "buttonsInside": true,
+            "twoColumns": true,
+            "squareCards": true,
+            "allCardsPresent": true,
+            "scale": 0.5874999761581421
+        },
+        {
+            "name": "HD portrait",
+            "width": 720,
+            "height": 1280,
+            "safeFrameInside": true,
+            "buttonsInside": true,
+            "twoColumns": true,
+            "squareCards": true,
+            "allCardsPresent": true,
+            "scale": 0.940625011920929
+        },
+        {
+            "name": "Full HD",
+            "width": 1080,
+            "height": 1920,
+            "safeFrameInside": true,
+            "buttonsInside": true,
+            "twoColumns": true,
+            "squareCards": true,
+            "allCardsPresent": true,
+            "scale": 1.368749976158142
+        },
+        {
+            "name": "19.5:9 notch",
+            "width": 1080,
+            "height": 2340,
+            "safeFrameInside": true,
+            "buttonsInside": true,
+            "twoColumns": true,
+            "squareCards": true,
+            "allCardsPresent": true,
+            "scale": 1.5
+        },
+        {
+            "name": "20:9 punch-hole",
+            "width": 1080,
+            "height": 2400,
+            "safeFrameInside": true,
+            "buttonsInside": true,
+            "twoColumns": true,
+            "squareCards": true,
+            "allCardsPresent": true,
+            "scale": 1.5
+        },
+        {
+            "name": "Tall 21:9",
+            "width": 1080,
+            "height": 2520,
+            "safeFrameInside": true,
+            "buttonsInside": true,
+            "twoColumns": true,
+            "squareCards": true,
+            "allCardsPresent": true,
+            "scale": 1.5
+        },
+        {
+            "name": "QHD tall",
+            "width": 1440,
+            "height": 3200,
+            "safeFrameInside": true,
+            "buttonsInside": true,
+            "twoColumns": true,
+            "squareCards": true,
+            "allCardsPresent": true,
+            "scale": 2.0
+        },
+        {
+            "name": "Tablet portrait",
+            "width": 1536,
+            "height": 2048,
+            "safeFrameInside": true,
+            "buttonsInside": true,
+            "twoColumns": true,
+            "squareCards": true,
+            "allCardsPresent": true,
+            "scale": 1.5125000476837159
+        },
+        {
+            "name": "Foldable inner",
+            "width": 1768,
+            "height": 2208,
+            "safeFrameInside": true,
+            "buttonsInside": true,
+            "twoColumns": true,
+            "squareCards": true,
+            "allCardsPresent": true,
+            "scale": 1.584375023841858
+        },
+        {
+            "name": "Landscape window fallback",
+            "width": 1920,
+            "height": 1080,
+            "safeFrameInside": true,
+            "buttonsInside": true,
+            "twoColumns": true,
+            "squareCards": true,
+            "allCardsPresent": true,
+            "scale": 0.75
+        },
+        {
+            "name": "Resized window",
+            "width": 600,
+            "height": 900,
+            "safeFrameInside": true,
+            "buttonsInside": true,
+            "twoColumns": true,
+            "squareCards": true,
+            "allCardsPresent": true,
+            "scale": 0.640625
+        }
+    ]
+}

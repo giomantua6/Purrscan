@@ -1,0 +1,1 @@
+PASS: scan action closes review, passes cropped texture, and preserves gallery source.

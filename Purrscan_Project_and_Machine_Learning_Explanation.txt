@@ -1,0 +1,515 @@
+PURRSCAN PROJECT AND MACHINE LEARNING EXPLANATION
+
+Your Purrscan project is a Unity application that identifies possible cat breeds from photos, explains those breeds, and lets users build a personal CatDex collection. Its machine learning runs locally inside the app.
+
+I examined your C# scripts, the saved Keras model configurations, the model conversion code, and your later training reports. I also checked the installed breed model against your training export: the Unity project currently contains the breed model from your November 18, 2026 expanded-training run.
+
+I did not find your original Colab notebook in the project, so I can explain the architecture saved in your models and how the application uses it, but I cannot verify every step of your original Colab experiment.
+
+1. What Purrscan does as a complete application
+
+Purrscan combines several connected features:
+
+- A camera scanner for taking a new cat photo.
+- A gallery upload option for scanning an existing image.
+- A photo review screen with optional cropping and quality advice.
+- A cat-versus-not-cat model.
+- A second model that scores 21 cat categories.
+- A results screen showing the strongest possible matches.
+- Breed information and comparison screens.
+- A CatDex collection unlocked through confirmed camera captures.
+- Local scan history.
+- A feedback system that collects labelled images for future training.
+- An interactive cat companion.
+- Settings for appearance, sound, accessibility, history, and feedback.
+
+Unity provides the screens, camera access, navigation, interaction, and storage. Your trained models provide the numerical predictions.
+
+The central connection between those two parts is PurrscanML.cs (C:/Users/User/Downloads/Purrscan/Assets/PurrscanML.cs).
+
+2. How Google Colab, TensorFlow, and Keras fit together
+
+When you say you “made the model in Google Colab, then extracted it to Keras,” a more precise description is:
+
+> You trained a neural network in Google Colab using TensorFlow/Keras, then saved the trained model as a .keras file.
+
+These names describe different parts of the workflow.
+
+Google Colab is the environment where you run Python notebooks. It provides computing resources and a place to load datasets, train models, and inspect results.
+
+TensorFlow is the machine learning framework that performs the numerical operations needed for training and prediction.
+
+Keras is the higher-level model API used to define layers, connect them, configure training, and save the resulting model.
+
+The .keras file is the saved model artifact. It preserves the architecture and learned weights, and can also preserve training configuration and optimizer state. Keras documents this format as a ZIP-based archive containing configuration, weights, and metadata. Keras saving documentation (https://keras.io/guides/serialization_and_saving/)
+
+Your project contains these original saved models:
+
+- cat_notcat_model.keras
+- purrscan_cat_breed_model.keras
+
+It also contains a separate JSON file defining the breed class names.
+
+Saving the model means that its learned numerical parameters can be loaded later without repeating the original training.
+
+The original dataset does not need to accompany every prediction. The app uses the learned weights rather than searching through the training photographs.
+
+3. What training actually teaches your models
+
+Training uses examples consisting of an image and its correct label.
+
+For the first model, labels represent categories such as:
+
+> Cat or not cat.
+
+For the second model, labels represent categories such as:
+
+> Bengal, Persian, Siamese, or another supported class.
+
+During training, the model processes an image and produces a prediction. A loss function measures how far that prediction is from the supplied label.
+
+The optimizer then adjusts trainable weights to reduce that error over many examples.
+
+An epoch is one pass through the training dataset. Training usually requires multiple epochs because a single pass is generally insufficient to learn a useful decision boundary.
+
+A trained model does not contain a human-written rule such as “blue eyes mean Siamese.” It learns combinations of visual patterns that helped distinguish labels in the training data.
+
+Those patterns can include useful characteristics such as coat texture and facial structure, but can also include unwanted associations with backgrounds, lighting, or photography styles. That is why dataset quality and independent evaluation matter.
+
+4. Your project uses two separate neural networks
+
+Your recognition system has two stages.
+
+The first asks:
+
+> Is there enough evidence that this image contains a cat?
+
+Only after that stage passes does the second ask:
+
+> Which of the supported cat categories best matches this image?
+
+This prevents the breed classifier from being applied indiscriminately to every image.
+
+However, it is important to understand what your “cat detector” does. In this project, it is a whole-image binary classifier. It returns a cat/not-cat score. It does not return a bounding box, automatically isolate a cat, or count multiple cats.
+
+Your optional crop is selected by the user.
+
+5. The architecture of your original cat/not-cat model
+
+I inspected the configuration stored inside cat_notcat_model.keras. Its main layers are:
+
+1. An input accepting a 224 × 224 RGB image.
+2. A rescaling layer.
+3. A MobileNetV2 feature extractor.
+4. Global average pooling.
+5. Dropout with a rate of 0.2.
+6. A Dense layer with one sigmoid output.
+
+Each part has a specific job.
+
+The input layer defines the expected image dimensions.
+
+The rescaling layer transforms pixel values from approximately 0–255 into −1 to +1:
+
+normalized value = pixel value / 127.5 − 1
+
+This matches MobileNetV2’s documented preprocessing range. TensorFlow MobileNetV2 documentation (https://www.tensorflow.org/api_docs/python/tf/keras/applications/MobileNetV2)
+
+MobileNetV2 is the convolutional neural network backbone. It transforms the image into learned feature representations.
+
+Global average pooling compresses the spatial feature maps into a feature vector that the final classifier can use.
+
+Dropout randomly suppresses some activations during training to discourage excessive dependence on particular features. It is inactive during normal prediction.
+
+The final sigmoid layer produces one value between zero and one.
+
+Your saved training configuration records:
+
+- Adam optimizer.
+- Learning rate of approximately 0.001.
+- Binary cross-entropy loss.
+- Accuracy as a metric.
+
+These are the settings preserved in the saved model; they do not prove that every earlier experiment used the same settings.
+
+The MobileNetV2 backbone is marked frozen in the saved configuration. That means its weights were not trainable in that saved setup.
+
+6. The architecture of your original breed model
+
+Your original purrscan_cat_breed_model.keras has a similar backbone, with a different classification head:
+
+1. Input: 224 × 224 × 3.
+2. Training augmentation.
+3. Rescaling into −1 to +1.
+4. Frozen MobileNetV2.
+5. Global average pooling.
+6. Dropout with a rate of 0.3.
+7. A Dense layer with 21 softmax outputs.
+
+Your augmentation block contains random flipping, rotation, and zooming.
+
+These transformations create variations of training images so the model can learn to tolerate differences in pose and framing. They do not create new verified cats or new breed labels; they create modified views of existing examples.
+
+The final layer contains 21 outputs because your app supports 21 classes.
+
+Softmax converts the final numerical outputs into scores that sum to approximately one across those classes.
+
+Your original saved breed model records:
+
+- Adam optimizer.
+- Learning rate of approximately 0.0002.
+- Sparse categorical cross-entropy loss.
+- Accuracy as a metric.
+
+“Sparse categorical” means the correct class can be represented as a class index, such as 0, 1, or 2, rather than a full one-hot vector.
+
+This architecture supports reusing an existing visual backbone while training a task-specific classification head. The files confirm MobileNetV2 and a frozen backbone, but without the original notebook I cannot independently establish how the initial backbone weights were obtained.
+
+7. The 21 categories Purrscan recognises
+
+Your installed label file contains:
+
+Abyssinian, American Shorthair, Bengal, Birman, British Shorthair, Cornish Rex, Devon Rex, Himalayan, Maine Coon, Manx, Norwegian Forest Cat, Oriental Shorthair, Persian, Puspin, Ragdoll, Russian Blue, Savannah, Scottish Fold, Siamese, Sphynx, and Turkish Angora.
+
+Technically, these are the model’s supported classification categories.
+
+The output order is crucial. For example, output index 0 corresponds to abyssinian_cat, and index 1 corresponds to american_shorthair_cat.
+
+A model output is initially just an array of numbers. The JSON label file tells Unity which name belongs to each number.
+
+If someone reordered the labels without changing the model, the app could display the wrong breed even though inference ran successfully.
+
+Your conversion and later training workflows preserve this order.
+
+8. How the Keras model becomes usable by Unity
+
+Your runtime connection is:
+
+Saved Keras model → ONNX export → Unity model import → C# inference → application result.
+
+Unity does not directly execute your .keras files in the scanning code.
+
+Your original conversion script is export_models.py (C:/Users/User/Downloads/Purrscan/MLValidation/export_models.py). It:
+
+1. Loads each Keras model using TensorFlow.
+2. Constructs an inference model with a fixed input shape.
+3. Omits training augmentation and dropout from the exported inference path.
+4. Converts the model using tf2onnx.
+5. Writes an .onnx model.
+6. Compares predictions from Keras and ONNX Runtime.
+7. Exports the class names into the label format Unity expects.
+
+ONNX is a portable representation of the model’s computation and weights. This conversion allows the trained network to run through a different inference engine.
+
+Your original exporter uses ONNX opset 15, which identifies the operation definitions used in the exported graph.
+
+The original exporter also checks that Keras and ONNX outputs differ by less than 0.0001 on a generated sample. Later training reports record additional comparisons using real images.
+
+Conversion preserves the trained calculation; it does not train the model again or inherently improve its accuracy.
+
+Your runtime model files are:
+
+- Assets/Resources/PurrscanML/cat_detector.onnx
+- Assets/Resources/PurrscanML/cat_breed.onnx
+
+The Resources location lets your C# code load them by resource name.
+
+9. How Unity loads and runs the models
+
+Your project uses com.unity.ai.inference, version 2.6.1.
+
+In PurrscanML.cs, the app loads the two model assets and creates a worker for each one:
+
+csharp
+detector = new Worker(ModelLoader.Load(cat), BackendType.CPU);
+classifier = new Worker(ModelLoader.Load(breed), BackendType.CPU);
+
+
+A worker is the runtime object that executes a model.
+
+Your code explicitly chooses the CPU backend for both models. The current scanning implementation therefore runs their computations on the CPU.
+
+The workers are created when needed and reused for later scans. When the component is destroyed, the workers are disposed to release their resources.
+
+The inference path is local. A scan does not need to send the image to Colab or contact your Python training scripts.
+
+Colab belongs to model development. Unity runs the exported model during app use.
+
+10. What happens when the user takes or uploads a photo
+
+PurrscanCamera.cs (C:/Users/User/Downloads/Purrscan/Assets/PurrscanCamera.cs) coordinates image acquisition.
+
+For a camera capture, it:
+
+- Starts the camera after handling permission requirements.
+- Displays the preview.
+- Copies a captured frame into a Texture2D.
+- Corrects orientation and mirroring.
+- Stops the camera.
+- Marks the image as a camera capture.
+- Opens photo review.
+
+For gallery input, it uses NativeGallery to open the image picker and load the selected file. The code keeps CPU-readable pixels because the inference preprocessing needs to read them.
+
+The app remembers whether the image came from the camera or gallery. This affects CatDex eligibility later.
+
+The Android camera implementation has a native camera path, while other supported paths use Unity’s webcam interface.
+
+11. What “Smart Scan Check” actually does
+
+Before prediction, the user can optionally draw a crop around one cat.
+
+The quality checker examines:
+
+- Brightness.
+- Image detail as a rough indicator of blur or softness.
+- Whether the selected area is smaller than the model’s 224 × 224 input size.
+
+Its detail check uses variation in a Laplacian-style image calculation.
+
+These are ordinary image-processing heuristics. They are not another trained neural network.
+
+The advice can suggest brighter lighting, a sharper image, or a closer photo. A warning changes the button to “Scan anyway”, so it remains advisory.
+
+The checker cannot guarantee a correct prediction, verify ancestry, or confirm that only one cat is present.
+
+12. How a Unity image becomes model input
+
+Your model cannot directly understand a Unity texture object. The code must turn the image into an array of numbers.
+
+For every scan, PurrscanML.cs:
+
+1. Samples the selected image onto a 224 × 224 grid.
+2. Reads red, green, and blue values.
+3. Converts Unity’s approximately 0–1 channel values to 0–255.
+4. Reverses the vertical sampling direction to match the expected image-row order.
+5. Places the values into a float tensor.
+
+The tensor shape is:
+
+[1, 224, 224, 3]
+
+This means:
+
+- 1: one image.
+- 224: height.
+- 224: width.
+- 3: RGB channels.
+
+The layout is NHWC: batch, height, width, channels.
+
+The code supplies raw 0–255 values because normalization is already embedded inside the model. Applying the same normalization again in C# would change the input incorrectly.
+
+The selected image is resampled into a square. Your current ML preprocessing does not add aspect-preserving padding, so a rectangular selection can be stretched into that square input.
+
+Matching preprocessing between training and deployment matters just as much as loading the correct weights.
+
+13. How the app decides whether to show a breed
+
+The cat model runs first.
+
+Your default configuration treats its sigmoid output as the not-cat score, so C# calculates:
+
+cat score = 1 − detector output
+
+For example, a detector output of 0.10 becomes a cat score of 0.90.
+
+The script’s default cat threshold is 0.65.
+
+If the cat score falls below that threshold, the app reports that no cat was confidently detected and skips breed classification.
+
+If it passes, the breed classifier processes the same input tensor.
+
+The breed model returns 21 scores. Your code then:
+
+- Matches scores to labels.
+- Discards invalid numerical results.
+- Ranks the supported categories.
+- Keeps the top three matches.
+- Checks the strongest score against the default breed threshold of 0.55.
+
+A lower score produces an uncertain result. A score meeting the threshold leads to a possible-breed result and the confirmation screen.
+
+The top-three display preserves the original model scores. It does not rescale those three entries to sum to 100%.
+
+14. What a displayed percentage means
+
+A result such as “Persian — 80% model score” means the model assigned that score to the Persian category for that image.
+
+It does not establish an 80% probability of verified Persian ancestry.
+
+Your training report specifically says the scores are not calibrated probabilities.
+
+Also, your classifier has a fixed set of supported outputs. It has no general-purpose learned “unknown breed” output.
+
+A mixed cat or an unsupported breed can therefore receive a strong score for one of the known categories.
+
+Your correction screen offers Mixed / Unknown, but that option is a user-recorded correction category. It is not an additional output in the installed 21-class model.
+
+15. What happens after the user confirms a result
+
+PurrscanFeedback.cs (C:/Users/User/Downloads/Purrscan/Assets/PurrscanFeedback.cs) asks whether the proposed breed matches the cat.
+
+Choosing No rejects the result and saves no confirmed feedback, history entry, or CatDex photo for that confirmation.
+
+Choosing Yes, Save starts the confirmation flow.
+
+If feedback saving is enabled, the app saves a resized 224 × 224 image and metadata locally. The metadata includes:
+
+- The selected breed.
+- The model score.
+- Camera or gallery source.
+- Confirmation time.
+- Image hash.
+- Label source.
+- A model-version field.
+
+A SHA-256 hash helps prevent duplicate saved examples. If the same saved image already exists with a different confirmed label, the code raises a conflict.
+
+If feedback saving is disabled, the user can still confirm the result without saving that training example.
+
+History saving is controlled separately.
+
+The application then opens the breed profile and, for eligible camera captures, attempts to add the discovery to CatDex.
+
+16. How CatDex, history, and breed information differ
+
+These systems serve different purposes.
+
+CatDex is the collection. Your code only unlocks or adds a photo when the confirmed result comes from the current camera capture. Gallery uploads can be recognised, but they do not unlock CatDex.
+
+CatDex stores breed entries, discovery times, and collected photos.
+
+Scan history stores confirmed scan records, their source, model scores, and thumbnails. It keeps up to 100 recent records and supports searching and filtering.
+
+Breed information comes from your local catalog, rather than being generated by the model.
+
+BreedCatalog.cs loads descriptions and facts from breed_info.json, including appearance, temperament, size, lifespan, colours, and comparison information.
+
+The model selects a category identifier. The catalog supplies the readable information associated with that identifier.
+
+These local data stores are separate, so clearing scan history does not automatically delete CatDex photos or confirmed training examples.
+
+17. Does Purrscan learn immediately when someone presses Yes?
+
+No. Your installed model does not update its weights after a confirmation.
+
+Pressing Yes can collect a labelled example for future training. It does not run backpropagation inside Unity.
+
+Your improvement workflow is:
+
+1. Collect confirmed or manually labelled examples.
+2. Review their labels.
+3. Export them as a ZIP.
+4. Transfer that ZIP to the development computer.
+5. Import the examples using your Python tools.
+6. Retrain a candidate model.
+7. Evaluate the candidate.
+8. Export an approved candidate to ONNX.
+9. Install it in the Unity project.
+10. Validate it and distribute an updated application.
+
+Your project includes import_examples.py, retrain_local.py, and train_feedback.py for this workflow.
+
+The documented feedback trainer updates Dense classification layers while retaining the feature extractor. It mixes feedback with original training images to reduce forgetting.
+
+It compares baseline and candidate validation accuracy and macro F1, exporting a candidate only when its stated acceptance conditions pass.
+
+This is offline retraining using collected feedback, rather than continuous learning on the phone.
+
+The correction workflow also deliberately stores unverified corrections separately, with training eligibility disabled. A correction does not automatically become trusted training data or unlock CatDex.
+
+18. How your current breed model differs from the original Colab export
+
+Your project has progressed beyond the original saved breed model.
+
+I verified that the installed cat_breed.onnx has exactly the same SHA-256 hash as:
+
+MLTraining/expanded_breeds_20261118/breed_candidate.onnx
+
+That confirms which exported model is currently in the Unity project.
+
+Your local training configuration also points to that run’s breed_candidate.keras as the base for future feedback training.
+
+The current architecture retains:
+
+- Input rescaling.
+- Frozen MobileNetV2.
+- Global average pooling.
+- A 21-class Dense softmax head.
+
+Your November 18 experiment compared four classification-head configurations using frozen MobileNetV2 features.
+
+The selected configuration was linear_rehearsal at epoch 19. It used a single Dense classification head, AdamW, class balancing, label smoothing, and reduced weight for the newly added examples.
+
+“Rehearsal” means retaining earlier training examples alongside new ones so the classifier can improve on the added data without unnecessarily losing its earlier performance.
+
+The existing cat/not-cat detector was retained.
+
+19. What your recorded evaluation actually shows
+
+Your expanded-training report (C:/Users/User/Downloads/Purrscan/MLTraining/expanded_breeds_20261118/RESULTS.md) records:
+
+- 27,376 training images.
+- 3,444 validation images.
+- 3,414 test images.
+
+The report describes filtering duplicates, conflicts, invalid files, and other excluded examples, while preserving earlier split assignments.
+
+On the combined test set:
+
+| Metric | Previous classifier | Updated classifier |
+|---|---:|---:|
+| Top-one accuracy | 44.1% | 56.6% |
+| Top-three accuracy | 69.9% | 82.5% |
+| Macro F1 | 0.451 | 0.547 |
+
+Top-one accuracy measures how often the highest-ranked class matches the supplied label.
+
+Top-three accuracy measures how often the supplied label appears anywhere in the three highest-ranked classes.
+
+Macro F1 averages a precision-and-recall measure equally across classes, making performance on smaller categories more visible.
+
+At the 0.55 breed threshold, the report records 48.0% coverage and 76.4% accuracy among accepted test images.
+
+That means the classifier accepted approximately 48% of those test examples at that threshold, and approximately 76.4% of that accepted subset had the correct top result.
+
+It does not mean the full application is 76.4% accurate on all real-world scans. That calculation excludes the cat detector’s behaviour.
+
+The report also records close numerical agreement between Keras, ONNX, and a Unity parity check. Those checks support conversion correctness for the tested inputs; they do not establish general recognition accuracy.
+
+These are existing project results that I read, rather than training or evaluation that I reran during this explanation.
+
+20. The limitations already recorded in your project
+
+Your own records identify several practical limits.
+
+The retained cat detector incorrectly accepted a dog test image. Once a non-cat passes that gate, the breed classifier can still assign it a cat category.
+
+Some training-folder labels are questionable, and the original model’s training provenance is unknown.
+
+Duplicate checks help reduce leakage, but cannot guarantee that all photographs of the same cat or source were separated correctly.
+
+Some classes have small test support. For example, the expanded report contains only 10 Puspin test examples, so that class’s measured performance has substantial uncertainty.
+
+The deployment record says the updated model was validated in the Unity Editor, but no APK rebuild or physical-device test was performed for that recorded deployment. An already installed phone build can therefore contain an older model.
+
+I also noticed that the feedback metadata still uses a hard-coded November 15 model-version string, while the installed breed model matches the November 18 export. That can make future feedback records misleading about which model generated them.
+
+21. The companion and the rest of the Unity experience
+
+Your companion system offers Orenji, Snow, Pinty, Marsh, Ellie, and Cookie.
+
+It supports petting, feeding, playing, resting, expressions, guidance, and locally saved care values such as food, energy, and bond.
+
+Those behaviours are controlled by C# logic and saved preferences. They are separate from the breed-recognition neural networks.
+
+The broader interface includes an animated introduction, personalised naming, dark appearance, sound controls, larger text, reduced motion, responsive layout, and onboarding guidance.
+
+Your build settings include MainMenu and SampleScene. Navigation code coordinates the home page, scanner, uploads, CatDex, history, settings, and companion experience.
+
+Finally, Unity MCP is a development connection that lets an assistant inspect and work with your Unity Editor. It is separate from the machine learning inference path. Purrscan’s users do not need MCP or Colab connected for the bundled models to make predictions.
+
+A precise description you can use for your project is:
+
+> Purrscan is a Unity-based cat recognition and collection application. Its recognition pipeline uses two MobileNetV2-based neural networks: a binary cat/non-cat classifier followed by a 21-category cat classifier. The models were developed using TensorFlow/Keras, saved as Keras artifacts, converted to ONNX, and integrated into Unity for local CPU inference. The app preprocesses camera or gallery photos, ranks possible categories, applies score thresholds, and asks users to confirm results. Confirmed camera discoveries can unlock CatDex entries, while separately saved labelled examples support later offline retraining and model updates.

@@ -1,0 +1,64 @@
+# Unity generated files
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Bb]uild/
+/[Bb]uilds/
+/.vs/
+/.kilo/
+/.utmp/
+/*_BurstDebugInformation_DoNotShip/
+/Assets/_Recovery/
+/Assets/_Recovery.meta
+*.csproj
+*.sln
+*.slnx
+*.user
+*.pidb
+*.suo
+*.apk
+*.aab
+*.ipa
+*.app
+*.log
+*.bak
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+# Local settings, exports, and confidential submission materials
+/kilo.json
+/MLTraining/local_config.json
+/SubmissionPrivate/
+/.submission-build/
+/Captures/
+*.env
+.env*
+*.pfx
+*.keystore
+*.jks
+# Source datasets remain local; links and attribution are in DATASETS.md
+/Assets/Cat images breed/
+/Assets/Cat images breed.meta
+/Assets/ml cat data breed/
+/Assets/ml cat data breed.meta
+/Assets/new cat breeds image/
+/Assets/new cat breeds image.meta
+# Training caches and duplicate checkpoints; keep scripts and evaluation reports
+/MLTraining/prepared/
+/MLTraining/candidate/
+/MLTraining/imported/
+/MLTraining/new_photos_run/before_update/
+/MLTraining/expanded_breeds_20261118/before_deployment/
+*.npy
+*.npz
+/MLTraining/**/manifest.json
+/MLTraining/**/*.keras
+/MLTraining/**/*.onnx
+/MLTraining/**/*.jpg
+/MLTraining/**/*.png
+# Runtime models and original Keras models under Assets are retained

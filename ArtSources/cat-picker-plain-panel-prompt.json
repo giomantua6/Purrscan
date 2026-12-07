@@ -1,0 +1,6 @@
+{
+  "method": "Built-in image_gen edit",
+  "transparent_background": true,
+  "asset": "Assets/Resources/Navigation/cat-picker-panel.png",
+  "prompt": "Edit the supplied cat-picker background panel only. Remove ALL paw-print decorations from ALL four corners, both large and tiny paw marks, replacing them with the same uninterrupted pale cream interior. Preserve the existing rounded portrait frame, orange and amber inset rim, dark chocolate outer outline, cream center, proportions and overall polished illustrated style. The panel must be completely plain inside: no paws, no icons, no lettering, no cats, no ornaments. Preserve actual transparency outside the rounded frame. Output the empty background panel only."
+}

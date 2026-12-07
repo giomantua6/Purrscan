@@ -1,0 +1,6 @@
+{
+  "unity_vs_keras_max_error": 5.032989501829732e-07,
+  "unity_vs_onnx_max_error": 3.8408966063219196e-07,
+  "top1_agreement": true,
+  "output_count": 21
+}

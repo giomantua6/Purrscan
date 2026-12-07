@@ -1,0 +1,6 @@
+{
+  "method": "Built-in image_gen",
+  "transparent_background": true,
+  "asset": "Assets/Resources/Navigation/close-cat-picker.png",
+  "prompt": "Use case: stylized-concept. Asset type: standalone transparent PNG close-button icon for the cat selection dialog in Purrscan, a cute orange-and-cream cat companion mobile app. One small round orange button with a clean bold dark chocolate-brown outer outline, a slim cream inner rim, and one large unmistakable cream X in the center. The X has thick rounded ends and a thin dark-brown outline for excellent contrast. Polished kawaii sticker illustration, warm amber cel shading, subtle cream highlight, simple silhouette readable at 32 pixels. Centered square composition with narrow even safe transparent margins. Actual transparent background outside the circular button. No other lettering, no words, no cat character, no surrounding panel, no watermark, no checkerboard pattern."
+}

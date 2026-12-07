@@ -1,0 +1,95 @@
+{
+  "unsupported_breeds": [
+    "American Bobtail",
+    "American Curl",
+    "Bombay",
+    "Egyptian Mau",
+    "Exotic Shorthair"
+  ],
+  "invalid_images": [],
+  "conflict_groups": [
+    [
+      "Assets/Cat images breed/images/american_shorthair_cat/036.png",
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Abyssinian/Abyssinian_69.jpg",
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Birman/Birman_189.jpg",
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Maine Coon/Maine Coon_101.jpg",
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Manx/Manx_151.jpg",
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Norwegian Forest/Norwegian Forest_234.jpg",
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Scottish Fold/Scottish Fold_109.jpg",
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Scottish Fold/Scottish Fold_170.jpg",
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Scottish Fold/Scottish Fold_233.jpg",
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Scottish Fold/Scottish Fold_255.jpg",
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Scottish Fold/Scottish Fold_279.jpg",
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Scottish Fold/Scottish Fold_281.jpg",
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Scottish Fold/Scottish Fold_37.jpg",
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Scottish Fold/Scottish Fold_61.jpg",
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Scottish Fold/Scottish Fold_90.jpg",
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Sphynx/Sphynx_84.jpg"
+    ],
+    [
+      "Assets/Cat images breed/images/american_shorthair_cat/095.png",
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Scottish Fold/Scottish Fold_319.jpg"
+    ],
+    [
+      "Assets/Cat images breed/images/maine_coon_cat/132.png",
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Norwegian Forest/Norwegian Forest_240.jpg"
+    ],
+    [
+      "Assets/Cat images breed/images/ragdoll_cat/088.png",
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Persian/Persian_50.jpg"
+    ],
+    [
+      "Assets/Cat images breed/images/ragdoll_cat/018.png",
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Turkish Angora/Turkish Angora_269.jpg"
+    ],
+    [
+      "Assets/Cat images breed/images/ragdoll_cat/052.png",
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Birman/Birman_214.jpg",
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Maine Coon/Maine Coon_27.jpg"
+    ],
+    [
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Abyssinian/Abyssinian_270.jpg",
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Scottish Fold/Scottish Fold_287.jpg"
+    ],
+    [
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Maine Coon/Maine Coon_338.jpg",
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Norwegian Forest/Norwegian Forest_51.jpg"
+    ],
+    [
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Persian/Persian_316.jpg",
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Ragdoll/Ragdoll_162.jpg"
+    ]
+  ],
+  "counts": {
+    "old_train": 3844,
+    "old_validation": 481,
+    "old_test": 478,
+    "new_test": 530,
+    "new_validation": 520,
+    "new_train": 4155
+  },
+  "labels": [
+    "abyssinian_cat",
+    "american_shorthair_cat",
+    "bengal_cat",
+    "birman_cat",
+    "british_shorthair_cat",
+    "cornish_rex_cat",
+    "devon_rex_cat",
+    "himalayan_cat",
+    "maine_coon_cat",
+    "manx_cat",
+    "norwegian_forest_cat",
+    "oriental_shorthair_cat",
+    "persian_cat",
+    "puspin_cat",
+    "ragdoll_cat",
+    "russian_blue_cat",
+    "savannah_cat",
+    "scottish_fold_cat",
+    "siamese_cat",
+    "sphynx_cat",
+    "turkish_angora_cat"
+  ],
+  "caveat": "New evaluation excludes perceptual matches to old prepared data. Same-cat/source identity still needs human review. Old model training history is unknown; old-set scores are regression checks, not proven independent accuracy."
+}

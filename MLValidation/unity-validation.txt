@@ -1,0 +1,6 @@
+Unity ML smoke test
+cat: Possible breed: abyssinian
+Model score: 97%
+dog: Possible breed: turkish angora
+Model score: 62%
+flower: No cat confidently detected. Try a clearer photo of one cat.

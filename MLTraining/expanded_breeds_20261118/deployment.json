@@ -1,0 +1,22 @@
+{
+  "timestamp": "2026-11-18T12:15:21.808927+00:00",
+  "previous_model_sha256": "1071ca55fcd568b7bd9b9699ff40149983ed9106906597bbf603857f2350f334",
+  "updated_model_sha256": "6f38a61811850ca6ab1bb9cd00660f3351355b04e041ce18b776373b49809d94",
+  "detector_sha256": "13bf34627e3a68a7972c66982a149664d2e48136995e5d78165c64504c9dbf5c",
+  "keras_sha256": "e680ff11145d60211a10a7e8942b7de6a43d1d74d3873084578e44e6aef436fc",
+  "version": "purrscan-expanded-breeds-20261118",
+  "class_order_unchanged": true,
+  "onnx_checked": true,
+  "unity_validated": true,
+  "unity_device_tested": false,
+  "apk_rebuilt": false,
+  "backup": "C:\\Users\\User\\Downloads\\Purrscan\\MLTraining\\expanded_breeds_20261118\\before_deployment",
+  "release_policy": "Fixed validation winner; final-test accuracy/F1 must improve overall and on added data; previous test decline capped at two percentage points. Failed check stops release, never retries against test.",
+  "unity_parity": {
+    "unity_vs_keras_max_error": 5.032989501829732e-07,
+    "unity_vs_onnx_max_error": 3.8408966063219196e-07,
+    "top1_agreement": true,
+    "output_count": 21
+  },
+  "detector_known_limitation": "Existing cat/not-cat model accepts dog.jpg; breed-only update does not retrain that detector."
+}

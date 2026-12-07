@@ -1,0 +1,936 @@
+fileFormatVersion: 2
+guid: 60ec6e1733caa6047a238c44c2052a97
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1726646799724520132
+    second: excited_0
+  - first:
+      213: -3071924734162874386
+    second: excited_1
+  - first:
+      213: -9209549384194250271
+    second: excited_2
+  - first:
+      213: 5153639222530330315
+    second: excited_3
+  - first:
+      213: -7747697923857277207
+    second: excited_4
+  - first:
+      213: 1487759801589661706
+    second: excited_5
+  - first:
+      213: 6218435122441661881
+    second: excited_6
+  - first:
+      213: 4716085790501371896
+    second: excited_7
+  - first:
+      213: 1088127423727549257
+    second: excited_8
+  - first:
+      213: -8393789172128442821
+    second: excited_9
+  - first:
+      213: 6231566026012232181
+    second: excited_10
+  - first:
+      213: -5805197791046426628
+    second: excited_11
+  - first:
+      213: -4239237679754435119
+    second: excited_12
+  - first:
+      213: 1693222016351004330
+    second: excited_13
+  - first:
+      213: 8867081727561206268
+    second: excited_14
+  - first:
+      213: -184347151192136757
+    second: excited_15
+  - first:
+      213: 390180267249113978
+    second: excited_16
+  - first:
+      213: 836669709546463044
+    second: excited_17
+  - first:
+      213: -5091836264358842774
+    second: excited_18
+  - first:
+      213: -1356683578395610552
+    second: excited_19
+  - first:
+      213: -3608451812710711915
+    second: excited_20
+  - first:
+      213: -4139522905190105561
+    second: excited_21
+  - first:
+      213: 6373174228517894612
+    second: excited_22
+  - first:
+      213: 8076780927379610074
+    second: excited_23
+  - first:
+      213: -6610542078119588463
+    second: excited_24
+  - first:
+      213: -621346497221280250
+    second: excited_25
+  - first:
+      213: -3363918150387949433
+    second: excited_26
+  - first:
+      213: 9075818597408682955
+    second: excited_27
+  - first:
+      213: -5075342404371356361
+    second: excited_28
+  - first:
+      213: -3624135095331259342
+    second: excited_29
+  - first:
+      213: -8877145301430059356
+    second: excited_30
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: excited_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 23
+        width: 1233
+        height: 1211
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c2252ebd1846f710800000000000000
+      internalID: 1726646799724520132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: excited_1
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 1148
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eef4c73eab45e55d0800000000000000
+      internalID: -3071924734162874386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: excited_2
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 1046
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e92fad11ab113080800000000000000
+      internalID: -9209549384194250271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: excited_3
+      rect:
+        serializedVersion: 2
+        x: 997
+        y: 1032
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcec0775197658740800000000000000
+      internalID: 5153639222530330315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: excited_4
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 980
+        width: 17
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ee947d89c5aa7490800000000000000
+      internalID: -7747697923857277207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: excited_5
+      rect:
+        serializedVersion: 2
+        x: 1192
+        y: 958
+        width: 43
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a008bd438a595a410800000000000000
+      internalID: 1487759801589661706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: excited_6
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 312
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bda2f31cc15c4650800000000000000
+      internalID: 6218435122441661881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: excited_7
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 284
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fff9112a07e27140800000000000000
+      internalID: 4716085790501371896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: excited_8
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 274
+        width: 18
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94b34a1702ec91f00800000000000000
+      internalID: 1088127423727549257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: excited_9
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 206
+        width: 26
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3693cb5835438b80800000000000000
+      internalID: -8393789172128442821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: excited_10
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 198
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f90adec848fa7650800000000000000
+      internalID: 6231566026012232181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: excited_11
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 206
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cff9bc5cd5bcf6fa0800000000000000
+      internalID: -5805197791046426628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: excited_12
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 194
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d529cb6ac33b25c0800000000000000
+      internalID: -4239237679754435119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: excited_13
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 173
+        width: 15
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa6e87ae3788f7710800000000000000
+      internalID: 1693222016351004330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: excited_14
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 150
+        width: 44
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf984a5f9d33e0b70800000000000000
+      internalID: 8867081727561206268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: excited_15
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 181
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc366d12e31117df0800000000000000
+      internalID: -184347151192136757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: excited_16
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 174
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7b10c3c2e23a6500800000000000000
+      internalID: 390180267249113978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: excited_17
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 146
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44f98dffaa27c9b00800000000000000
+      internalID: 836669709546463044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: excited_18
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 144
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6e607035e92659b0800000000000000
+      internalID: -5091836264358842774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: excited_19
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 157
+        width: 11
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 842bf1539771c2de0800000000000000
+      internalID: -1356683578395610552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: excited_20
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 144
+        width: 28
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59d734ad1343cedc0800000000000000
+      internalID: -3608451812710711915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: excited_21
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 142
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72efc8099d57d86c0800000000000000
+      internalID: -4139522905190105561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: excited_22
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 146
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d9bb7eb130127850800000000000000
+      internalID: 6373174228517894612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: excited_23
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 128
+        width: 21
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad99c19f57d761070800000000000000
+      internalID: 8076780927379610074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: excited_24
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 128
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19dc8ec0103a244a0800000000000000
+      internalID: -6610542078119588463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: excited_25
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 136
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60e31be17a88067f0800000000000000
+      internalID: -621346497221280250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: excited_26
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 114
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78023a8d346f051d0800000000000000
+      internalID: -3363918150387949433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: excited_27
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 113
+        width: 22
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc3bd68bde8c3fd70800000000000000
+      internalID: 9075818597408682955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: excited_28
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 112
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 735e7f939f2c099b0800000000000000
+      internalID: -5075342404371356361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: excited_29
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 112
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23cf0c0155c74bdc0800000000000000
+      internalID: -3624135095331259342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: excited_30
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 55
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4aebbb8a16b0ec480800000000000000
+      internalID: -8877145301430059356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      excited_0: 1726646799724520132
+      excited_1: -3071924734162874386
+      excited_10: 6231566026012232181
+      excited_11: -5805197791046426628
+      excited_12: -4239237679754435119
+      excited_13: 1693222016351004330
+      excited_14: 8867081727561206268
+      excited_15: -184347151192136757
+      excited_16: 390180267249113978
+      excited_17: 836669709546463044
+      excited_18: -5091836264358842774
+      excited_19: -1356683578395610552
+      excited_2: -9209549384194250271
+      excited_20: -3608451812710711915
+      excited_21: -4139522905190105561
+      excited_22: 6373174228517894612
+      excited_23: 8076780927379610074
+      excited_24: -6610542078119588463
+      excited_25: -621346497221280250
+      excited_26: -3363918150387949433
+      excited_27: 9075818597408682955
+      excited_28: -5075342404371356361
+      excited_29: -3624135095331259342
+      excited_3: 5153639222530330315
+      excited_30: -8877145301430059356
+      excited_4: -7747697923857277207
+      excited_5: 1487759801589661706
+      excited_6: 6218435122441661881
+      excited_7: 4716085790501371896
+      excited_8: 1088127423727549257
+      excited_9: -8393789172128442821
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

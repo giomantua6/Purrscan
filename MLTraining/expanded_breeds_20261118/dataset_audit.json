@@ -1,0 +1,556 @@
+{
+  "new_folder_counts": {
+    "abyssinian_cat": 255,
+    "american_shorthair_cat": 5295,
+    "bengal_cat": 2477,
+    "birman_cat": 227,
+    "british_shorthair_cat": 567,
+    "cornish_rex_cat": 171,
+    "devon_rex_cat": 119,
+    "himalayan_cat": 1301,
+    "maine_coon_cat": 1418,
+    "manx_cat": 2059,
+    "norwegian_forest_cat": 580,
+    "oriental_shorthair_cat": 491,
+    "persian_cat": 4018,
+    "ragdoll_cat": 2669,
+    "russian_blue_cat": 1870,
+    "scottish_fold_cat": 380,
+    "siamese_cat": 2888,
+    "sphynx_cat": 209,
+    "turkish_angora_cat": 750
+  },
+  "decoded_new": 27738,
+  "unsupported_folders": [],
+  "invalid_images": [
+    {
+      "path": "C:\\Users\\User\\Downloads\\Purrscan\\Assets\\new cat breeds image\\Abyssinian\\14210840_249.jpg",
+      "error": "Shortest edge below 64 pixels"
+    },
+    {
+      "path": "C:\\Users\\User\\Downloads\\Purrscan\\Assets\\new cat breeds image\\Manx\\23683110_7490.jpg",
+      "error": "Shortest edge below 64 pixels"
+    },
+    {
+      "path": "C:\\Users\\User\\Downloads\\Purrscan\\Assets\\new cat breeds image\\Ragdoll\\31398856_4296.jpg",
+      "error": "Shortest edge below 64 pixels"
+    },
+    {
+      "path": "C:\\Users\\User\\Downloads\\Purrscan\\Assets\\new cat breeds image\\Ragdoll\\31398867_4295.jpg",
+      "error": "Shortest edge below 64 pixels"
+    },
+    {
+      "path": "C:\\Users\\User\\Downloads\\Purrscan\\Assets\\new cat breeds image\\Ragdoll\\31398878_4294.jpg",
+      "error": "Shortest edge below 64 pixels"
+    },
+    {
+      "path": "C:\\Users\\User\\Downloads\\Purrscan\\Assets\\new cat breeds image\\Ragdoll\\31398893_4293.jpg",
+      "error": "Shortest edge below 64 pixels"
+    }
+  ],
+  "conflict_groups": [
+    [
+      "Assets/Cat images breed/images/abyssinian_cat/108.png",
+      "Assets/Cat images breed/images/bengal_cat/145.png",
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Ragdoll/Ragdoll_140.jpg",
+      "Assets/new cat breeds image/British Shorthair/18338431_2056.jpg",
+      "Assets/new cat breeds image/Persian/26682708_7283.jpg",
+      "Assets/new cat breeds image/Ragdoll/22675167_7087.jpg",
+      "Assets/new cat breeds image/Turkish Angora/39631970_567.jpg"
+    ],
+    [
+      "Assets/Cat images breed/images/abyssinian_cat/218.png",
+      "Assets/new cat breeds image/Ragdoll/28013256_5397.jpg"
+    ],
+    [
+      "Assets/Cat images breed/images/british_shorthair_cat/149.png",
+      "Assets/new cat breeds image/Persian/27676943_6958.jpg"
+    ],
+    [
+      "Assets/Cat images breed/images/british_shorthair_cat/152.png",
+      "Assets/new cat breeds image/American Shorthair/44777297_4772.jpg"
+    ],
+    [
+      "Assets/Cat images breed/images/cornish_rex_cat/220.png",
+      "Assets/new cat breeds image/Russian Blue/44168628_3924.jpg"
+    ],
+    [
+      "Assets/Cat images breed/images/devon_rex_cat/178.png",
+      "Assets/new cat breeds image/Bengal/19758456_8911.jpg"
+    ],
+    [
+      "Assets/Cat images breed/images/manx_cat/026.png",
+      "Assets/new cat breeds image/Persian/30186023_5824.jpg"
+    ],
+    [
+      "Assets/Cat images breed/images/russian_blue_cat/161.png",
+      "Assets/new cat breeds image/Siamese/46702621_210.jpg"
+    ],
+    [
+      "Assets/Cat images breed/images/sphynx_cat/172.png",
+      "Assets/new cat breeds image/Persian/28933059_6292.jpg"
+    ],
+    [
+      "Assets/Cat images breed/images/turkish_angora_cat/076.png",
+      "Assets/new cat breeds image/Persian/27841785_6863.jpg",
+      "Assets/new cat breeds image/Persian/34507928_4218.jpg",
+      "Assets/new cat breeds image/Ragdoll/26327933_5900.jpg",
+      "Assets/new cat breeds image/Turkish Angora/24455954_2058.jpg"
+    ],
+    [
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Abyssinian/Abyssinian_78.jpg",
+      "Assets/new cat breeds image/Persian/44046057_983.jpg"
+    ],
+    [
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Abyssinian/Abyssinian_320.jpg",
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Abyssinian/Abyssinian_340.jpg",
+      "Assets/new cat breeds image/British Shorthair/42332983_372.jpg"
+    ],
+    [
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Abyssinian/Abyssinian_190.jpg",
+      "Assets/new cat breeds image/Ragdoll/25610474_6133.jpg"
+    ],
+    [
+      "Assets/ml cat data breed/CatBreedsRefined-v2/American Shorthair/American Shorthair_199.jpg",
+      "Assets/new cat breeds image/American Shorthair/41353269_9969.jpg",
+      "Assets/new cat breeds image/Persian/44165218_931.jpg"
+    ],
+    [
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Bengal/Bengal_347.jpg",
+      "Assets/new cat breeds image/American Shorthair/44590642_5030.jpg"
+    ],
+    [
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Birman/Birman_41.jpg",
+      "Assets/new cat breeds image/Himalayan/34338979_2488.jpg"
+    ],
+    [
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Birman/Birman_204.jpg",
+      "Assets/new cat breeds image/Himalayan/35260678_2246.jpg"
+    ],
+    [
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Birman/Birman_17.jpg",
+      "Assets/new cat breeds image/Himalayan/34261819_2503.jpg"
+    ],
+    [
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Birman/Birman_127.jpg",
+      "Assets/new cat breeds image/Himalayan/34580881_2415.jpg"
+    ],
+    [
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Birman/Birman_194.jpg",
+      "Assets/new cat breeds image/Himalayan/32779052_2889.jpg"
+    ],
+    [
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Birman/Birman_115.jpg",
+      "Assets/new cat breeds image/Himalayan/34578963_2416.jpg"
+    ],
+    [
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Birman/Birman_29.jpg",
+      "Assets/new cat breeds image/Himalayan/34270958_2501.jpg"
+    ],
+    [
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Birman/Birman_216.jpg",
+      "Assets/new cat breeds image/Himalayan/36503768_1991.jpg"
+    ],
+    [
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Birman/Birman_341.jpg",
+      "Assets/new cat breeds image/Himalayan/34190095_2532.jpg"
+    ],
+    [
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Birman/Birman_207.jpg",
+      "Assets/new cat breeds image/Himalayan/33039498_2827.jpg"
+    ],
+    [
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Birman/Birman_182.jpg",
+      "Assets/new cat breeds image/Himalayan/32122659_3038.jpg"
+    ],
+    [
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Birman/Birman_181.jpg",
+      "Assets/new cat breeds image/Himalayan/32076579_3055.jpg"
+    ],
+    [
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Birman/Birman_218.jpg",
+      "Assets/new cat breeds image/Himalayan/36612258_1960.jpg"
+    ],
+    [
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Birman/Birman_176.jpg",
+      "Assets/new cat breeds image/Himalayan/34882234_2339.jpg"
+    ],
+    [
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Birman/Birman_256.jpg",
+      "Assets/new cat breeds image/Himalayan/33449485_2738.jpg"
+    ],
+    [
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Birman/Birman_102.jpg",
+      "Assets/new cat breeds image/Himalayan/34543734_2434.jpg"
+    ],
+    [
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Birman/Birman_188.jpg",
+      "Assets/new cat breeds image/Himalayan/34933036_2329.jpg"
+    ],
+    [
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Birman/Birman_193.jpg",
+      "Assets/new cat breeds image/Himalayan/32603023_2927.jpg"
+    ],
+    [
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Birman/Birman_184.jpg",
+      "Assets/new cat breeds image/Himalayan/32221577_3008.jpg"
+    ],
+    [
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Birman/Birman_180.jpg",
+      "Assets/new cat breeds image/Himalayan/32053223_3060.jpg"
+    ],
+    [
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Birman/Birman_209.jpg",
+      "Assets/new cat breeds image/Himalayan/35835923_2125.jpg"
+    ],
+    [
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Birman/Birman_187.jpg",
+      "Assets/new cat breeds image/Himalayan/32444059_2953.jpg",
+      "Assets/new cat breeds image/Himalayan/33214066_2793.jpg"
+    ],
+    [
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Birman/Birman_292.jpg",
+      "Assets/new cat breeds image/Himalayan/33959725_2587.jpg"
+    ],
+    [
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Birman/Birman_77.jpg",
+      "Assets/new cat breeds image/Himalayan/34470791_2449.jpg"
+    ],
+    [
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Birman/Birman_152.jpg",
+      "Assets/new cat breeds image/Himalayan/34729337_2382.jpg"
+    ],
+    [
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Birman/Birman_197.jpg",
+      "Assets/new cat breeds image/Himalayan/32917025_2856.jpg"
+    ],
+    [
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Birman/Birman_185.jpg",
+      "Assets/new cat breeds image/Himalayan/32258280_2988.jpg"
+    ],
+    [
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Birman/Birman_206.jpg",
+      "Assets/new cat breeds image/Himalayan/35637363_2158.jpg"
+    ],
+    [
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Birman/Birman_35.jpg",
+      "Assets/new cat breeds image/Himalayan/33663928_2672.jpg"
+    ],
+    [
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Birman/Birman_174.jpg",
+      "Assets/new cat breeds image/Himalayan/31937681_3094.jpg"
+    ],
+    [
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Birman/Birman_4.jpg",
+      "Assets/new cat breeds image/Himalayan/34210415_2527.jpg"
+    ],
+    [
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Birman/Birman_178.jpg",
+      "Assets/new cat breeds image/Himalayan/31947774_3090.jpg"
+    ],
+    [
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Birman/Birman_217.jpg",
+      "Assets/new cat breeds image/Himalayan/36553842_1972.jpg"
+    ],
+    [
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Birman/Birman_177.jpg",
+      "Assets/new cat breeds image/Himalayan/31940636_3093.jpg"
+    ],
+    [
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Birman/Birman_183.jpg",
+      "Assets/new cat breeds image/Himalayan/32166741_3028.jpg"
+    ],
+    [
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Birman/Birman_220.jpg",
+      "Assets/new cat breeds image/Himalayan/36632564_1949.jpg"
+    ],
+    [
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Birman/Birman_213.jpg",
+      "Assets/new cat breeds image/Himalayan/36397059_2019.jpg"
+    ],
+    [
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Birman/Birman_140.jpg",
+      "Assets/new cat breeds image/Himalayan/34671210_2398.jpg"
+    ],
+    [
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Birman/Birman_173.jpg",
+      "Assets/new cat breeds image/Himalayan/31918360_3096.jpg"
+    ],
+    [
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Birman/Birman_205.jpg",
+      "Assets/new cat breeds image/Himalayan/35488297_2180.jpg"
+    ],
+    [
+      "Assets/ml cat data breed/CatBreedsRefined-v2/British Shorthair/British Shorthair_40.jpg",
+      "Assets/new cat breeds image/Oriental Short Hair/14475262_2839.jpg"
+    ],
+    [
+      "Assets/ml cat data breed/CatBreedsRefined-v2/British Shorthair/British Shorthair_10.jpg",
+      "Assets/new cat breeds image/Manx/44429209_1030.jpg",
+      "Assets/new cat breeds image/Norwegian Forest Cat/25317738_2161.jpg",
+      "Assets/new cat breeds image/Russian Blue/42635200_5819.jpg",
+      "Assets/new cat breeds image/Russian Blue/42635231_5818.jpg",
+      "Assets/new cat breeds image/Scottish Fold/26148947_600.jpg"
+    ],
+    [
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Maine Coon/Maine Coon_68.jpg",
+      "Assets/new cat breeds image/Maine Coon/42825067_7487.jpg",
+      "Assets/new cat breeds image/Norwegian Forest Cat/42889466_330.jpg"
+    ],
+    [
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Ragdoll/Ragdoll_82.jpg",
+      "Assets/new cat breeds image/Persian/45997387_296.jpg",
+      "Assets/new cat breeds image/Persian/46000084_297.jpg"
+    ],
+    [
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Ragdoll/Ragdoll_49.jpg",
+      "Assets/new cat breeds image/Oriental Short Hair/18041062_2477.jpg"
+    ],
+    [
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Russian Blue/Russian Blue_150.jpg",
+      "Assets/new cat breeds image/Bengal/34711694_4189.jpg",
+      "Assets/new cat breeds image/Russian Blue/42225470_6328.jpg"
+    ],
+    [
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Russian Blue/Russian Blue_173.jpg",
+      "Assets/new cat breeds image/Oriental Short Hair/46722564_5.jpg",
+      "Assets/new cat breeds image/Ragdoll/38854247_2263.jpg",
+      "Assets/new cat breeds image/Russian Blue/42601012_5840.jpg"
+    ],
+    [
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Scottish Fold/Scottish Fold_54.jpg",
+      "Assets/new cat breeds image/Persian/43444247_1212.jpg",
+      "Assets/new cat breeds image/Persian/44951977_621.jpg"
+    ],
+    [
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Scottish Fold/Scottish Fold_331.jpg",
+      "Assets/new cat breeds image/Persian/36623649_3493.jpg"
+    ],
+    [
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Scottish Fold/Scottish Fold_197.jpg",
+      "Assets/new cat breeds image/Maine Coon/45163338_3369.jpg",
+      "Assets/new cat breeds image/Russian Blue/45482288_2138.jpg"
+    ],
+    [
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Scottish Fold/Scottish Fold_15.jpg",
+      "Assets/new cat breeds image/Persian/28444489_6539.jpg",
+      "Assets/new cat breeds image/Persian/46610902_58.jpg"
+    ],
+    [
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Siamese/Siamese_291.jpg",
+      "Assets/new cat breeds image/Persian/28710623_6409.jpg",
+      "Assets/new cat breeds image/Scottish Fold/23946725_679.jpg"
+    ],
+    [
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Sphynx/Sphynx_238.jpg",
+      "Assets/new cat breeds image/Ragdoll/30201103_4680.jpg"
+    ],
+    [
+      "Assets/ml cat data breed/CatBreedsRefined-v2/Turkish Angora/Turkish Angora_166.jpg",
+      "Assets/new cat breeds image/Persian/38160437_2868.jpg",
+      "Assets/new cat breeds image/Turkish Angora/22010374_2362.jpg"
+    ],
+    [
+      "Assets/new cat breeds image/Abyssinian/46003585_33.jpg",
+      "Assets/new cat breeds image/American Shorthair/46002221_1750.jpg"
+    ],
+    [
+      "Assets/new cat breeds image/Abyssinian/46105551_26.jpg",
+      "Assets/new cat breeds image/Bengal/34700674_4192.jpg",
+      "Assets/new cat breeds image/Ragdoll/37299403_2643.jpg"
+    ],
+    [
+      "Assets/new cat breeds image/American Shorthair/42240450_8604.jpg",
+      "Assets/new cat breeds image/American Shorthair/45118886_4112.jpg",
+      "Assets/new cat breeds image/American Shorthair/46262203_47626.jpg",
+      "Assets/new cat breeds image/Bengal/42940299_1609.jpg"
+    ],
+    [
+      "Assets/new cat breeds image/American Shorthair/42337278_8440.jpg",
+      "Assets/new cat breeds image/Bengal/44594127_1032.jpg"
+    ],
+    [
+      "Assets/new cat breeds image/American Shorthair/42810559_7697.jpg",
+      "Assets/new cat breeds image/Manx/39259357_2384.jpg"
+    ],
+    [
+      "Assets/new cat breeds image/American Shorthair/43357888_6795.jpg",
+      "Assets/new cat breeds image/Bengal/30073987_5766.jpg",
+      "Assets/new cat breeds image/Maine Coon/44510611_4645.jpg",
+      "Assets/new cat breeds image/Persian/45261472_514.jpg",
+      "Assets/new cat breeds image/Russian Blue/44779608_3281.jpg"
+    ],
+    [
+      "Assets/new cat breeds image/American Shorthair/43707051_6208.jpg",
+      "Assets/new cat breeds image/Ragdoll/32466185_3988.jpg",
+      "Assets/new cat breeds image/Ragdoll/32741954_3923.jpg",
+      "Assets/new cat breeds image/Ragdoll/32741975_3922.jpg",
+      "Assets/new cat breeds image/Ragdoll/32742015_3921.jpg",
+      "Assets/new cat breeds image/Ragdoll/32742059_3920.jpg"
+    ],
+    [
+      "Assets/new cat breeds image/American Shorthair/45354092_3516.jpg",
+      "Assets/new cat breeds image/American Shorthair/45700877_2969.jpg",
+      "Assets/new cat breeds image/Siamese/46091746_2961.jpg"
+    ],
+    [
+      "Assets/new cat breeds image/American Shorthair/46204630_13722.jpg",
+      "Assets/new cat breeds image/Persian/40183102_2257.jpg"
+    ],
+    [
+      "Assets/new cat breeds image/Bengal/30260200_5696.jpg",
+      "Assets/new cat breeds image/British Shorthair/23685983_1657.jpg"
+    ],
+    [
+      "Assets/new cat breeds image/Bengal/32929535_4794.jpg",
+      "Assets/new cat breeds image/Maine Coon/45867673_1977.jpg"
+    ],
+    [
+      "Assets/new cat breeds image/Bengal/34355229_4290.jpg",
+      "Assets/new cat breeds image/Ragdoll/32673638_3941.jpg"
+    ],
+    [
+      "Assets/new cat breeds image/Bengal/36473720_3590.jpg",
+      "Assets/new cat breeds image/Ragdoll/44845268_736.jpg",
+      "Assets/new cat breeds image/Russian Blue/43799382_4327.jpg"
+    ],
+    [
+      "Assets/new cat breeds image/Bengal/43805824_1263.jpg",
+      "Assets/new cat breeds image/Maine Coon/43805809_5756.jpg"
+    ],
+    [
+      "Assets/new cat breeds image/Bengal/45855119_431.jpg",
+      "Assets/new cat breeds image/Russian Blue/45855098_1603.jpg"
+    ],
+    [
+      "Assets/new cat breeds image/Himalayan/33893378_2610.jpg",
+      "Assets/new cat breeds image/Himalayan/35406304_2204.jpg",
+      "Assets/new cat breeds image/Norwegian Forest Cat/34020805_1141.jpg",
+      "Assets/new cat breeds image/Persian/34370170_4284.jpg",
+      "Assets/new cat breeds image/Persian/35198055_3934.jpg",
+      "Assets/new cat breeds image/Persian/35198062_3933.jpg",
+      "Assets/new cat breeds image/Persian/35262343_3919.jpg",
+      "Assets/new cat breeds image/Persian/35264014_3918.jpg",
+      "Assets/new cat breeds image/Persian/35317131_3890.jpg",
+      "Assets/new cat breeds image/Persian/35317148_3889.jpg",
+      "Assets/new cat breeds image/Persian/36431280_3546.jpg",
+      "Assets/new cat breeds image/Persian/36765492_3438.jpg",
+      "Assets/new cat breeds image/Ragdoll/38393009_2347.jpg",
+      "Assets/new cat breeds image/Turkish Angora/36765935_798.jpg"
+    ],
+    [
+      "Assets/new cat breeds image/Himalayan/41896749_883.jpg",
+      "Assets/new cat breeds image/Persian/41896741_1711.jpg"
+    ],
+    [
+      "Assets/new cat breeds image/Maine Coon/45844232_2025.jpg",
+      "Assets/new cat breeds image/Ragdoll/41589931_1715.jpg"
+    ],
+    [
+      "Assets/new cat breeds image/Maine Coon/46339343_40687.jpg",
+      "Assets/new cat breeds image/Siamese/46339340_40688.jpg"
+    ],
+    [
+      "Assets/new cat breeds image/Oriental Short Hair/31689301_1181.jpg",
+      "Assets/new cat breeds image/Ragdoll/22924825_7009.jpg",
+      "Assets/new cat breeds image/Turkish Angora/37775438_710.jpg"
+    ],
+    [
+      "Assets/new cat breeds image/Oriental Short Hair/33126713_1057.jpg",
+      "Assets/new cat breeds image/Persian/36376532_3573.jpg",
+      "Assets/new cat breeds image/Russian Blue/44888760_3112.jpg"
+    ],
+    [
+      "Assets/new cat breeds image/Persian/34441760_4252.jpg",
+      "Assets/new cat breeds image/Ragdoll/37357978_2628.jpg"
+    ],
+    [
+      "Assets/new cat breeds image/Persian/37014565_3339.jpg",
+      "Assets/new cat breeds image/Ragdoll/26527494_5839.jpg"
+    ],
+    [
+      "Assets/new cat breeds image/Persian/40794894_2133.jpg",
+      "Assets/new cat breeds image/Ragdoll/29580628_4868.jpg",
+      "Assets/new cat breeds image/Turkish Angora/33327844_1103.jpg"
+    ],
+    [
+      "Assets/new cat breeds image/Persian/44285801_887.jpg",
+      "Assets/new cat breeds image/Ragdoll/34477382_3385.jpg"
+    ],
+    [
+      "Assets/new cat breeds image/Persian/45095177_585.jpg",
+      "Assets/new cat breeds image/Ragdoll/33597164_3649.jpg"
+    ]
+  ],
+  "cross_split_groups_excluded": [],
+  "new_overlap_excluded": 2211,
+  "new_cluster_copies_excluded": 1057,
+  "counts": {
+    "previous_train": 7946,
+    "previous_validation": 993,
+    "previous_test": 997,
+    "added_train": 19430,
+    "added_validation": 2451,
+    "added_test": 2417
+  },
+  "per_class": {
+    "abyssinian_cat": 638,
+    "american_shorthair_cat": 5050,
+    "bengal_cat": 2863,
+    "birman_cat": 630,
+    "british_shorthair_cat": 962,
+    "cornish_rex_cat": 378,
+    "devon_rex_cat": 315,
+    "himalayan_cat": 1451,
+    "maine_coon_cat": 1889,
+    "manx_cat": 2567,
+    "norwegian_forest_cat": 1126,
+    "oriental_shorthair_cat": 698,
+    "persian_cat": 4391,
+    "puspin_cat": 106,
+    "ragdoll_cat": 3020,
+    "russian_blue_cat": 2183,
+    "savannah_cat": 191,
+    "scottish_fold_cat": 998,
+    "siamese_cat": 3159,
+    "sphynx_cat": 700,
+    "turkish_angora_cat": 919
+  },
+  "labels": [
+    "abyssinian_cat",
+    "american_shorthair_cat",
+    "bengal_cat",
+    "birman_cat",
+    "british_shorthair_cat",
+    "cornish_rex_cat",
+    "devon_rex_cat",
+    "himalayan_cat",
+    "maine_coon_cat",
+    "manx_cat",
+    "norwegian_forest_cat",
+    "oriental_shorthair_cat",
+    "persian_cat",
+    "puspin_cat",
+    "ragdoll_cat",
+    "russian_blue_cat",
+    "savannah_cat",
+    "scottish_fold_cat",
+    "siamese_cat",
+    "sphynx_cat",
+    "turkish_angora_cat"
+  ],
+  "source_root": "C:\\Users\\User\\Downloads\\Purrscan\\Assets\\new cat breeds image",
+  "caveat": "Perceptual grouping is not proof of original-image provenance or same-cat/source separation. Original model training data is unknown. Labels, sources and licenses require human review. Previously inspected test data is not a fresh blind benchmark.",
+  "manual_exclusions": [
+    {
+      "path": "Assets/new cat breeds image/Abyssinian/38670660_224.jpg",
+      "reason": "Poster rather than a cat photograph"
+    },
+    {
+      "path": "Assets/new cat breeds image/American Shorthair/43797389_6045.jpg",
+      "reason": "Text document rather than a cat photograph"
+    }
+  ],
+  "pet_id_conflict_groups": [],
+  "repeated_pet_images_excluded": 0
+}
