@@ -7,7 +7,7 @@ Members: Gio M. Mantua; John Mark Purog; Lord John Christian Sanchez.
 ## Portfolio attachments
 
 - [ ] Final PowerPoint: review `Purrscan_Project.pptx` before uploading.
-- [ ] Working GitHub repository URL: publish and verify `https://github.com/giomantua6/Purrscan` before using it in the submission. This is the intended address, not confirmation that the repository exists.
+- [x] GitHub project and documentation published: https://github.com/giomantua6/Purrscan
 - [ ] Dataset links from `../DATASETS.md`, plus the missing additional sources or collected-dataset link.
 - [ ] Gio's completed confidential peer contribution form, submitted separately to the instructor. Each member completes their own form.
 
@@ -18,7 +18,7 @@ Members: Gio M. Mantua; John Mark Purog; Lord John Christian Sanchez.
 - Slide 9: clarify that the test metrics are for breed classification on 3,414 images, excluding detector behavior.
 - Slide 13: change `Purrscan turnsa` to `Purrscan turns a`; replace `YOUR NAME • CLASS / GROUP` with the team names/course.
 - Review repeated/incorrect footer page numbers and template labels throughout.
-- Add the verified GitHub URL once publishing succeeds.
+- Add the GitHub URL to the slides: https://github.com/giomantua6/Purrscan
 
 ## Schedule and requirements supplied by the instructor
 
@@ -34,7 +34,7 @@ Good day! We are submitting Purrscan: Cat Breed Recognition and CatDex, our fina
 
 Attached: final PowerPoint presentation and my confidential peer contribution form.
 
-GitHub documentation: [paste the verified repository URL after publishing].
+GitHub documentation: https://github.com/giomantua6/Purrscan
 
 Dataset sources:
 https://github.com/AtharvaTaras/Cat-Breeds-Dataset

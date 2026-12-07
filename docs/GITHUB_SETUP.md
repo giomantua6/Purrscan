@@ -1,10 +1,12 @@
-# Publish the prepared local repository
+# GitHub repository and future updates
 
 Account supplied by Gio: `giomantua6`.
 
-Suggested repository: `Purrscan`.
+Published repository: https://github.com/giomantua6/Purrscan
 
-The local Git repository and `main` branch are prepared. Check the actual local status before proceeding. A local commit or remote URL does not mean that GitHub publishing succeeded.
+The project has been uploaded to the `main` branch. The confidential peer contribution forms remain excluded. To publish future changes from this folder, review `git status`, stage only the intended files, commit them, and run `git push`.
+
+## Original setup steps for reference
 
 1. Sign in to https://github.com/new as `giomantua6`.
 2. Create a repository named `Purrscan`. Use Public if your instructor needs access without an invitation; otherwise use Private and grant the instructor access.

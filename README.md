@@ -4,6 +4,8 @@ Purrscan is a Unity application that suggests possible cat categories from photo
 
 Final project for **CPE ELEC 1**, first semester, AY 2026–2027.
 
+GitHub repository: https://github.com/giomantua6/Purrscan
+
 ## Team
 
 - Gio M. Mantua
